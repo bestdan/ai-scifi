@@ -52,8 +52,14 @@ Don't pass `model:`.
    otherwise log it. A lost-list entry that touches a graded row is handled
    as that row.
 6. **The cover emblem.** Write `stories/<slug>/cover-emblem.svg`: one
-   object from the story, drawn as plain line art, that a reader would
-   recognise once they have read it. Every cover in the series draws its
+   object, drawn as plain line art, that a reader sees beside the title
+   before reading and recognises after. Choose it from the whole story,
+   not its opening:
+   - when the title names or alludes to something concrete, draw that (a
+     title about letters gets the letter);
+   - otherwise draw the story's most loaded recurring object, the one the
+     ending turns on;
+   - never an object that only sets the opening scene. Every cover in the series draws its
    emblem the same way, so keep to the house style:
    - an `<svg viewBox="0 0 1000 1000">` holding only shapes (`line`,
      `polyline`, `polygon`, `rect`, `circle`, `ellipse`, `path`);
