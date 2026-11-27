@@ -7,8 +7,9 @@ It understands the small subset of Markdown the stories use: a `# Title`,
 `## Section` headings, `*italic*`, paragraphs separated by blank lines, and a
 `<p align="center">…</p>` line used as a scene-break mark.
 
-The book gets a typographic cover (title and author only) rendered by
-scripts/make_cover.py, which needs Pillow and so runs through `uv`. If that
+The book gets a cover rendered by scripts/make_cover.py: the title, the
+author, and the line-art emblem in `cover-emblem.svg` beside final.md when
+there is one. It needs Pillow and cairosvg, so it runs through `uv`. If that
 fails, the EPUB is built without a cover and a warning is printed.
 """
 
@@ -78,7 +79,7 @@ def read_title(md: str) -> str:
     return to_xhtml_body(md)[0]
 
 
-def render_cover(title: str, author: str) -> bytes | None:
+def render_cover(title: str, author: str, emblem: Path | None = None) -> bytes | None:
     """Run make_cover.py through uv and return the JPEG, or None on failure."""
     uv = shutil.which("uv")
     if not uv:
@@ -88,7 +89,7 @@ def render_cover(title: str, author: str) -> bytes | None:
         jpg = Path(tmp) / "cover.jpg"
         result = subprocess.run(
             [uv, "run", "--quiet", "--script", str(HERE / "make_cover.py"),
-             title, author, str(jpg)],
+             title, author, str(jpg), *([str(emblem)] if emblem else [])],
             capture_output=True, text=True)
         if result.returncode != 0 or not jpg.exists():
             print(f"make_epub: cover failed, building without one\n{result.stderr}",
@@ -177,7 +178,9 @@ def main() -> None:
     src = Path(sys.argv[1])
     out = Path(sys.argv[2]) if len(sys.argv) == 3 else src.with_suffix(".epub")
     author = "ai-scifi"
-    cover = render_cover(read_title(src.read_text(encoding="utf-8")), author)
+    emblem = src.parent / "cover-emblem.svg"
+    cover = render_cover(read_title(src.read_text(encoding="utf-8")), author,
+                         emblem if emblem.exists() else None)
     build(src, out, author=author, cover=cover)
     print(out)
 

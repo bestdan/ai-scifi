@@ -59,6 +59,7 @@ stories/<slug>/
   debrief.md                 stage 10: the human's interview and scores
   lint-waivers.toml          optional: linted rules broken on purpose
   MORNING.md                 optional: a report for the human after an unattended run
+  cover-emblem.svg           stage 9: line-art emblem for the EPUB cover
   <title>.epub               optional: scripts/make_epub.py output
 ```
 

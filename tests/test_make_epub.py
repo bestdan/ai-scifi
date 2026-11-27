@@ -62,9 +62,20 @@ class MainTest(unittest.TestCase):
              mock.patch("sys.argv", ["make_epub.py", str(src), str(out)]), \
              mock.patch("sys.stdout"):
             me.main()
-        render.assert_called_once_with("The Long Tide", "ai-scifi")
+        render.assert_called_once_with("The Long Tide", "ai-scifi", None)
         with zipfile.ZipFile(out) as z:
             self.assertEqual(z.read("OEBPS/cover.jpg"), FAKE_JPEG)
+
+    def test_emblem_beside_the_manuscript_is_passed(self):
+        tmp = temp_dir(self)
+        src = tmp / "final.md"
+        src.write_text("# The Long Tide\n\nIt began.\n", encoding="utf-8")
+        (tmp / "cover-emblem.svg").write_text("<circle r='1'/>", encoding="utf-8")
+        with mock.patch.object(me, "render_cover", return_value=None) as render, \
+             mock.patch("sys.argv", ["make_epub.py", str(src), str(tmp / "out.epub")]), \
+             mock.patch("sys.stdout"):
+            me.main()
+        render.assert_called_once_with("The Long Tide", "ai-scifi", tmp / "cover-emblem.svg")
 
 
 class RenderCoverTest(unittest.TestCase):

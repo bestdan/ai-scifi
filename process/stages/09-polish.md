@@ -51,12 +51,32 @@ Don't pass `model:`.
    of it, restore draft N's wording of the passages involved and log it;
    otherwise log it. A lost-list entry that touches a graded row is handled
    as that row.
-6. **Optional EPUB.** For reading on a device, run
+6. **The cover emblem.** Write `stories/<slug>/cover-emblem.svg`: one
+   object from the story, drawn as plain line art, that a reader would
+   recognise once they have read it. Every cover in the series draws its
+   emblem the same way, so keep to the house style:
+   - an `<svg viewBox="0 0 1000 1000">` holding only shapes (`line`,
+     `polyline`, `polygon`, `rect`, `circle`, `ellipse`, `path`);
+   - no `fill`, no `stroke` colour, no text, no gradients and no images:
+     `scripts/make_cover.py` sets the ink and the 16-unit stroke, so every
+     emblem comes out in one colour and one hand;
+   - a thinner `stroke-width` on an element only for fine detail, such as
+     hatching or ruler ticks;
+   - one bold, simple object that fills most of the box and reads at
+     thumbnail size: a wheel, an envelope, a staircase, not a scene.
+   - a `data-palette` attribute on the `<svg>` element naming the cover
+     colour, one of the names in `PALETTES` in `scripts/make_cover.py`.
+     Pick one the last few stories' emblems don't use, so the shelf
+     varies.
+   The emblem may draw on anything in the story, including the premise:
+   the human has said a spoiler here is fine.
+7. **Optional EPUB.** For reading on a device, run
    `python3 scripts/make_epub.py stories/<slug>/final.md stories/<slug>/<title>.epub`.
-   The EPUB gets a cover showing only the title and author, so it gives
-   nothing of the premise away. `scripts/make_cover.py` renders it through
-   `uv`, and the first run needs an unsandboxed run to fetch Pillow. If the
-   cover fails, the EPUB is built without one and a warning is printed.
+   The cover shows the title, the author and the emblem, in a colour picked
+   from the title. `scripts/make_cover.py` renders it through `uv`, and the
+   first run needs an unsandboxed run to fetch Pillow and cairosvg. Without
+   an emblem the cover is the title alone. If the cover fails, the EPUB is
+   built without one and a warning is printed.
    `just kindle <slug>` builds the EPUB if it is missing or older than
    `final.md`, then emails it to the owner's Kindle. It needs an unsandboxed
    run, and uses the `ai-scifi` 1Password profile unless `OP_SA_PROFILE` is

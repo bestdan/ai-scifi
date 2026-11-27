@@ -39,6 +39,8 @@ You are running a fiction-writing pipeline, not a codebase. The process in
     example `calibration-02`), and never renamed after the premise.
   - **Commit messages** name the stage, not the premise.
   - **The end-of-run message** says only that the story is ready, and where.
+  - **The cover emblem is the one exception.** The human has said the
+    stage 9 emblem on the EPUB cover may show anything in the story.
 - **A persona is a lens, not an impersonation.** When you dispatch a persona
   agent, it reads its `personas/<name>.md` file and works in that role. It
   never claims to be the author, never invents quotes, and never imitates the
