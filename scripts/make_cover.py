@@ -1,58 +1,79 @@
 # /// script
 # requires-python = ">=3.10"
-# dependencies = ["pillow>=10.1"]
+# dependencies = ["pillow>=10.1", "cairosvg>=2.7"]
 # ///
-"""Render a typographic book cover (title and author only) as a JPEG.
+"""Render a book cover as a JPEG: a plain sans title over a line-art emblem.
 
-Usage: uv run scripts/make_cover.py "<title>" "<author>" out.jpg
+Usage: uv run scripts/make_cover.py "<title>" "<author>" out.jpg [emblem.svg]
 
-The cover carries nothing from the story but its title, so it can't give the
-premise away. The background colour is picked from the title, so a story keeps
-its cover across rebuilds and different stories look different on the shelf.
-The size is Kindle's recommended 1600x2560.
+Every cover follows one scheme, so the shelf reads as a series: a flat
+background colour, the title in capitals at the top, and one object from the
+story drawn as outline art in a darker shade of the background, large enough
+to run off the edges. The emblem is optional; without it the cover is the
+title alone.
+
+The emblem SVG is line art on a 1000x1000 viewBox. Its fill, stroke colour,
+default stroke width and line caps are set here, so every emblem draws in the
+same hand; the file supplies only the shapes.
+
+The colour comes from a `data-palette="<name>"` attribute on the emblem's
+<svg> element, naming one of PALETTES below; without one it is picked from
+the title, so a story keeps its cover across rebuilds either way. The size is Kindle's recommended 1600x2560.
 """
 
 import hashlib
+import io
+import re
 import shutil
 import subprocess
 import sys
+from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
 
 W, H = 1600, 2560
-MARGIN = 190
+TITLE_WIDTH = W - 260
+TITLE_TOP = 180
+TEXT = "#f2e46b"
+EMBLEM_SIZE = 1900
+EMBLEM_CENTRE_Y = 1150
+STROKE = 16
 
-# (background, text, accent): muted jacket colours with enough contrast for a
-# greyscale e-ink thumbnail.
-PALETTES = [
-    ("#1f3a4d", "#f3ead8", "#c9a96e"),  # deep teal
-    ("#4a1f2a", "#f5e9e0", "#d6a46b"),  # oxblood
-    ("#22382b", "#efe8d4", "#b9a46a"),  # forest
-    ("#2b2540", "#efe9f2", "#c5a3c9"),  # indigo
-    ("#5a3a1e", "#f6ecd9", "#e0b872"),  # umber
-    ("#1d2b2f", "#e9efe9", "#8fb8a8"),  # slate
-    ("#efe6d2", "#2a2420", "#9b3b2a"),  # paper with rust
-    ("#3c4a55", "#f1ede4", "#e3b25a"),  # storm
-]
+# name: (background, emblem ink), a saturated jacket colour and a darker shade.
+PALETTES = {
+    "brick": ("#c4553a", "#8f3a26"),
+    "teal": ("#2f8a7c", "#1f5f55"),
+    "magenta": ("#b0457f", "#7a2c57"),
+    "blue": ("#3f86b8", "#2a5d82"),
+    "orange": ("#d07a2c", "#93531a"),
+    "olive": ("#6b7f3a", "#4a5927"),
+    "violet": ("#6a5aa8", "#463a78"),
+    "crimson": ("#a8424a", "#742a31"),
+}
 
 # Tried in order before falling back to fontconfig, then to Pillow's own font.
 TITLE_FONTS = [
-    "/usr/share/fonts/truetype/noto/NotoSerifDisplay-Bold.ttf",
-    "/usr/share/fonts/truetype/noto/NotoSerif-Bold.ttf",
-    "/System/Library/Fonts/Supplemental/Baskerville.ttc",
-    "/System/Library/Fonts/Supplemental/Georgia Bold.ttf",
-    "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf",
+    "/usr/share/fonts/opentype/urw-base35/URWGothic-Demi.otf",
+    "/System/Library/Fonts/Supplemental/Futura.ttc",
+    "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
 ]
 AUTHOR_FONTS = [
-    "/usr/share/fonts/truetype/noto/NotoSerif-Italic.ttf",
-    "/System/Library/Fonts/Supplemental/Georgia Italic.ttf",
-    "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Italic.ttf",
+    "/usr/share/fonts/opentype/urw-base35/URWGothic-Book.otf",
+    "/System/Library/Fonts/Supplemental/Futura.ttc",
+    "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
 ]
 
 
-def palette(title: str) -> tuple[str, str, str]:
+def palette(title: str, emblem: str | None) -> tuple[str, str]:
+    """The emblem's `data-palette`, if it names one, else one picked from the title."""
+    named = re.search(r'<svg[^>]*\bdata-palette="([a-z]+)"', emblem or "")
+    if named and named.group(1) in PALETTES:
+        return PALETTES[named.group(1)]
+    if named:
+        sys.exit(f"make_cover: unknown palette {named.group(1)!r}; "
+                 f"choose one of {', '.join(PALETTES)}")
     digest = hashlib.sha256(title.encode("utf-8")).digest()
-    return PALETTES[digest[0] % len(PALETTES)]
+    return list(PALETTES.values())[digest[0] % len(PALETTES)]
 
 
 def loads(path: str) -> bool:
@@ -91,48 +112,60 @@ def wrap(draw: ImageDraw.ImageDraw, text: str, font, width: int) -> list[str]:
     return lines + [line] if line else lines
 
 
-def fit_title(draw, title, path, width, max_height):
+def fit_title(draw, title, path):
     """Largest size at which the title fits in at most four lines."""
-    for size in range(260, 60, -10):
+    for size in range(300, 60, -10):
         font = load(path, size)
-        lines = wrap(draw, title, font, width)
-        too_wide = any(draw.textlength(ln, font=font) > width for ln in lines)
-        if len(lines) <= 4 and not too_wide and len(lines) * size * 1.2 <= max_height:
+        lines = wrap(draw, title, font, TITLE_WIDTH)
+        if len(lines) <= 4 and all(draw.textlength(ln, font=font) <= TITLE_WIDTH
+                                   for ln in lines):
             return font, lines, size
     font = load(path, 60)
-    return font, wrap(draw, title, font, width), 60
+    return font, wrap(draw, title, font, TITLE_WIDTH), 60
 
 
-def render(title: str, author: str) -> Image.Image:
-    bg, fg, accent = palette(title)
+def emblem_svg(svg: str, ink: str) -> str:
+    """Wrap the emblem's shapes in the house style: unfilled, one ink, one weight."""
+    body = re.sub(r"<\?xml[^>]*\?>", "", svg)
+    body = re.sub(r"</?svg[^>]*>", "", body)
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" '
+            f'width="{EMBLEM_SIZE}" height="{EMBLEM_SIZE}">'
+            f'<g fill="none" stroke="{ink}" stroke-width="{STROKE}" '
+            f'stroke-linecap="round" stroke-linejoin="round">{body}</g></svg>')
+
+
+def draw_emblem(img: Image.Image, svg: str, ink: str) -> None:
+    import cairosvg
+
+    png = cairosvg.svg2png(bytestring=emblem_svg(svg, ink).encode("utf-8"))
+    layer = Image.open(io.BytesIO(png)).convert("RGBA")
+    img.paste(layer, ((W - EMBLEM_SIZE) // 2, EMBLEM_CENTRE_Y - EMBLEM_SIZE // 2), layer)
+
+
+def render(title: str, author: str, emblem: str | None = None) -> Image.Image:
+    bg, ink = palette(title, emblem)
     img = Image.new("RGB", (W, H), bg)
+    if emblem:
+        draw_emblem(img, emblem, ink)
     draw = ImageDraw.Draw(img)
-    inner = W - 2 * MARGIN
 
-    # A thin inset frame, like a cloth binding's blind stamp.
-    draw.rectangle([90, 90, W - 90, H - 90], outline=accent, width=6)
-
-    title_font, lines, size = fit_title(
-        draw, title.upper(), font_path(TITLE_FONTS, "serif:bold"), inner, 1100)
-    leading = int(size * 1.2)
-    block = leading * len(lines)
-    y = int(H * 0.40) - block // 2
-    draw.line([W // 2 - 140, y - 120, W // 2 + 140, y - 120], fill=accent, width=6)
+    font, lines, size = fit_title(draw, title.upper(), font_path(TITLE_FONTS, "sans:bold"))
+    y = TITLE_TOP
     for ln in lines:
-        draw.text((W // 2, y), ln, font=title_font, fill=fg, anchor="ma")
-        y += leading
-    draw.line([W // 2 - 140, y + 80, W // 2 + 140, y + 80], fill=accent, width=6)
+        draw.text((W // 2, y), ln, font=font, fill=TEXT, anchor="ma")
+        y += int(size * 1.02)
 
-    author_font = load(font_path(AUTHOR_FONTS, "serif:italic"), 90)
-    draw.text((W // 2, H - 330), author, font=author_font, fill=fg, anchor="ms")
+    author_font = load(font_path(AUTHOR_FONTS, "sans"), 96)
+    draw.text((W // 2, H - 200), author.upper(), font=author_font, fill=TEXT, anchor="ms")
     return img
 
 
 def main() -> None:
-    if len(sys.argv) != 4:
+    if len(sys.argv) not in (4, 5):
         sys.exit(__doc__)
-    title, author, out = sys.argv[1:]
-    render(title, author).save(out, "JPEG", quality=90)
+    title, author, out = sys.argv[1:4]
+    emblem = Path(sys.argv[4]).read_text(encoding="utf-8") if len(sys.argv) == 5 else None
+    render(title, author, emblem).save(out, "JPEG", quality=90)
     print(out)
 
 
