@@ -1,48 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" data-palette="crimson">
-<polygon points="200,80 720,80 820,180 820,920 200,920"/>
-<polyline points="720,80 720,180 820,180"/>
-<line x1="200" y1="240" x2="820" y2="240"/>
-<line x1="380" y1="240" x2="380" y2="920"/>
-<line x1="520" y1="240" x2="520" y2="920"/>
-<line x1="660" y1="240" x2="660" y2="920"/>
-<line x1="230" y1="300" x2="350" y2="300" stroke-width="7"/>
-<line x1="410" y1="300" x2="490" y2="300" stroke-width="7"/>
-<line x1="550" y1="300" x2="630" y2="300" stroke-width="7"/>
-<line x1="690" y1="300" x2="790" y2="300" stroke-width="7"/>
-<line x1="230" y1="360" x2="327" y2="360" stroke-width="7"/>
-<line x1="410" y1="360" x2="467" y2="360" stroke-width="7"/>
-<line x1="550" y1="360" x2="607" y2="360" stroke-width="7"/>
-<line x1="690" y1="360" x2="767" y2="360" stroke-width="7"/>
-<line x1="230" y1="420" x2="344" y2="420" stroke-width="7"/>
-<line x1="410" y1="420" x2="484" y2="420" stroke-width="7"/>
-<line x1="550" y1="420" x2="624" y2="420" stroke-width="7"/>
-<line x1="690" y1="420" x2="784" y2="420" stroke-width="7"/>
-<line x1="230" y1="480" x2="321" y2="480" stroke-width="7"/>
-<line x1="410" y1="480" x2="461" y2="480" stroke-width="7"/>
-<line x1="550" y1="480" x2="601" y2="480" stroke-width="7"/>
-<line x1="690" y1="480" x2="761" y2="480" stroke-width="7"/>
-<line x1="230" y1="540" x2="338" y2="540" stroke-width="7"/>
-<line x1="410" y1="540" x2="478" y2="540" stroke-width="7"/>
-<line x1="550" y1="540" x2="618" y2="540" stroke-width="7"/>
-<line x1="690" y1="540" x2="778" y2="540" stroke-width="7"/>
-<line x1="230" y1="600" x2="315" y2="600" stroke-width="7"/>
-<line x1="410" y1="600" x2="455" y2="600" stroke-width="7"/>
-<line x1="550" y1="600" x2="595" y2="600" stroke-width="7"/>
-<line x1="690" y1="600" x2="755" y2="600" stroke-width="7"/>
-<line x1="230" y1="660" x2="332" y2="660" stroke-width="7"/>
-<line x1="410" y1="660" x2="472" y2="660" stroke-width="7"/>
-<line x1="550" y1="660" x2="612" y2="660" stroke-width="7"/>
-<line x1="690" y1="660" x2="772" y2="660" stroke-width="7"/>
-<line x1="230" y1="720" x2="349" y2="720" stroke-width="7"/>
-<line x1="410" y1="720" x2="489" y2="720" stroke-width="7"/>
-<line x1="550" y1="720" x2="629" y2="720" stroke-width="7"/>
-<line x1="690" y1="720" x2="789" y2="720" stroke-width="7"/>
-<line x1="230" y1="780" x2="326" y2="780" stroke-width="7"/>
-<line x1="410" y1="780" x2="466" y2="780" stroke-width="7"/>
-<line x1="550" y1="780" x2="606" y2="780" stroke-width="7"/>
-<line x1="690" y1="780" x2="766" y2="780" stroke-width="7"/>
-<line x1="230" y1="840" x2="343" y2="840" stroke-width="7"/>
-<line x1="410" y1="840" x2="483" y2="840" stroke-width="7"/>
-<line x1="550" y1="840" x2="623" y2="840" stroke-width="7"/>
-<line x1="690" y1="840" x2="783" y2="840" stroke-width="7"/>
+<path d="M 500 250 Q 300 200 100 230 L 100 820 Q 300 790 500 840"/>
+<path d="M 500 250 Q 700 200 900 230 L 900 820 Q 700 790 500 840"/>
+<rect x="476" y="236" width="48" height="616"/>
+<line x1="130" y1="320" x2="470" y2="320" stroke-width="8"/>
+<line x1="215" y1="320" x2="215" y2="780" stroke-width="8"/>
+<line x1="300" y1="320" x2="300" y2="780" stroke-width="8"/>
+<line x1="385" y1="320" x2="385" y2="780" stroke-width="8"/>
+<line x1="130" y1="370" x2="470" y2="370" stroke-width="4"/>
+<line x1="130" y1="425" x2="470" y2="425" stroke-width="4"/>
+<line x1="130" y1="480" x2="470" y2="480" stroke-width="4"/>
+<line x1="130" y1="535" x2="470" y2="535" stroke-width="4"/>
+<line x1="130" y1="590" x2="470" y2="590" stroke-width="4"/>
+<line x1="130" y1="645" x2="470" y2="645" stroke-width="4"/>
+<line x1="130" y1="700" x2="470" y2="700" stroke-width="4"/>
+<line x1="130" y1="755" x2="470" y2="755" stroke-width="4"/>
+<line x1="530" y1="320" x2="870" y2="320" stroke-width="8"/>
+<line x1="615" y1="320" x2="615" y2="780" stroke-width="8"/>
+<line x1="700" y1="320" x2="700" y2="780" stroke-width="8"/>
+<line x1="785" y1="320" x2="785" y2="780" stroke-width="8"/>
+<line x1="530" y1="370" x2="870" y2="370" stroke-width="4"/>
+<line x1="530" y1="425" x2="870" y2="425" stroke-width="4"/>
+<line x1="530" y1="480" x2="870" y2="480" stroke-width="4"/>
+<line x1="530" y1="535" x2="870" y2="535" stroke-width="4"/>
+<line x1="530" y1="590" x2="870" y2="590" stroke-width="4"/>
+<line x1="530" y1="645" x2="870" y2="645" stroke-width="4"/>
+<line x1="530" y1="700" x2="870" y2="700" stroke-width="4"/>
+<line x1="530" y1="755" x2="870" y2="755" stroke-width="4"/>
 </svg>

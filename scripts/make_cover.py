@@ -36,7 +36,7 @@ TITLE_WIDTH = W - 260
 TITLE_TOP = 180
 TEXT = "#f2e46b"
 EMBLEM_SIZE = 1900
-EMBLEM_CENTRE_Y = 1150
+EMBLEM_CENTRE_Y = 1320
 STROKE = 16
 
 # name: (background, emblem ink), a saturated jacket colour and a darker shade.

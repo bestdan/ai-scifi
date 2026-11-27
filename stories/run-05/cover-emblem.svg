@@ -1,31 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" data-palette="violet">
-<circle cx="500" cy="500" r="440"/>
-<circle cx="500" cy="500" r="120"/>
-<circle cx="500" cy="500" r="200" stroke-dasharray="6 26" stroke-width="7"/>
-<circle cx="500" cy="500" r="280" stroke-dasharray="6 26" stroke-width="7"/>
-<circle cx="500" cy="500" r="360" stroke-dasharray="6 26" stroke-width="7"/>
-<line x1="930" y1="500" x2="650" y2="500" stroke-width="5"/>
-<line x1="915" y1="611" x2="645" y2="539" stroke-width="5"/>
-<line x1="872" y1="715" x2="630" y2="575" stroke-width="5"/>
-<line x1="804" y1="804" x2="606" y2="606" stroke-width="5"/>
-<line x1="715" y1="872" x2="575" y2="630" stroke-width="5"/>
-<line x1="611" y1="915" x2="539" y2="645" stroke-width="5"/>
-<line x1="500" y1="930" x2="500" y2="650" stroke-width="5"/>
-<line x1="389" y1="915" x2="461" y2="645" stroke-width="5"/>
-<line x1="285" y1="872" x2="425" y2="630" stroke-width="5"/>
-<line x1="196" y1="804" x2="394" y2="606" stroke-width="5"/>
-<line x1="128" y1="715" x2="370" y2="575" stroke-width="5"/>
-<line x1="85" y1="611" x2="355" y2="539" stroke-width="5"/>
-<line x1="70" y1="500" x2="350" y2="500" stroke-width="5"/>
-<line x1="85" y1="389" x2="355" y2="461" stroke-width="5"/>
-<line x1="128" y1="285" x2="370" y2="425" stroke-width="5"/>
-<line x1="196" y1="196" x2="394" y2="394" stroke-width="5"/>
-<line x1="285" y1="128" x2="425" y2="370" stroke-width="5"/>
-<line x1="389" y1="85" x2="461" y2="355" stroke-width="5"/>
-<line x1="500" y1="70" x2="500" y2="350" stroke-width="5"/>
-<line x1="611" y1="85" x2="539" y2="355" stroke-width="5"/>
-<line x1="715" y1="128" x2="575" y2="370" stroke-width="5"/>
-<line x1="804" y1="196" x2="606" y2="394" stroke-width="5"/>
-<line x1="872" y1="285" x2="630" y2="425" stroke-width="5"/>
-<line x1="915" y1="389" x2="645" y2="461" stroke-width="5"/>
+<path d="M 500 250 C 760 220 860 420 840 590 C 820 790 660 880 500 880 C 340 880 180 790 160 590 C 140 420 240 220 500 250 Z"/>
+<path d="M 500 290 C 720 265 805 430 790 590 C 775 760 640 835 500 835 C 360 835 225 760 210 590 C 195 430 280 265 500 290 Z" stroke-width="6"/>
+<path d="M 500 430 C 590 470 600 640 500 720 C 400 640 410 470 500 430 Z"/>
+<line x1="500" y1="450" x2="500" y2="700" stroke-width="6"/>
+<path d="M 500 250 Q 505 180 550 120"/>
+<path d="M 535 160 Q 640 70 760 110 Q 660 200 535 160 Z"/>
+<line x1="545" y1="155" x2="740" y2="112" stroke-width="6"/>
 </svg>
