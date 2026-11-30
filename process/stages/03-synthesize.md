@@ -35,15 +35,24 @@ Don't pass `model:`.
      premise serves it. A strong fit puts that line at the centre of what
      the protagonist does and decides, not in the setting or a subplot.
    - **Estimated minimum:** 3,000 words, plus about 1,500 for each novum or
-     twist after the first. A premise with two nova and a twist needs about
-     6,000. This is a heuristic resting on one story, calibration-01; check
-     it against each story's outcome.
+     twist after the first, plus about 750 for each other new thing the
+     reader must be taught before the plot can turn: an alien people, an
+     invented institution or office, a physical effect, a history. A premise
+     with two nova and a twist needs about 6,000 before those. Count setup
+     honestly: run-10's premise was estimated at 4,500 against a 6,000 top,
+     its first draft ran to 9,286, and the cuts to fit took the setup; the
+     human called it "a very ambitious story to try to tell in the amount of
+     words". This heuristic rests on calibration-01 and run-10; check it
+     against each story's outcome.
 2. After the critiques are in, add a summary table and a **Decision** to
    `03-synthesis.md`. The Decision names the chosen premise, says how it
    answers the panel's warnings, and lists what was declined.
 
-**Gate:** one premise. Reject a premise whose estimated minimum is above the
-top of the brief's length range, or narrow it until it fits. Reject a
+**Gate:** one premise. Reject a premise whose estimated minimum is above
+about three quarters of the top of the brief's length range, or narrow it
+until it fits: the slack is the room for explaining new things when they
+arrive (style guide, rule 2), which is what gets cut when a draft runs
+long. Reject a
 premise whose plain pitch doesn't hold up, whose novum doesn't bear
 directly on what the protagonist does all day, or whose Reach stays inside
 the household. Where a premise has an "other mind" line, ask of it: does

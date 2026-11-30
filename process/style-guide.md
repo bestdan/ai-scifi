@@ -30,13 +30,18 @@ default tone for every stage, from ideation on.
 
 1. **Specific over general.** Not "advanced technology" but the one device,
    what it's made of, and what it smells like when it overheats.
-2. **Live the novum, don't lecture it.** Characters who've lived with a thing
-   all their lives don't explain it to each other. The reader infers it from
-   what people take for granted. Exposition comes where a character in the
-   scene has a reason to explain, or from the narration at the payoff point
-   the bible's payoff ledger names. Living the novum is not a reason to leave
-   its mechanism unstated: what it does, and why this world needs it, is
-   said plainly on the page.
+2. **Explain the new thing when it arrives.** Characters who've lived with a
+   thing all their lives don't lecture each other about it, but the reader
+   hasn't lived with it, and the human finds inferring it from context
+   "feeling like work" (run-10 debrief, the pattern of several runs). So
+   anything new or novel the reader needs (the novum, what it does, a
+   physical effect like run-10's "cough", why the protagonist is there at
+   all) is explained plainly near its first appearance: through a scene, a
+   flashback, a story someone tells, or the narrator saying it outright.
+   Narration may simply explain; a first-person narrator new to the world
+   has every reason to. Leave to inference only what the reader can do
+   without. A confusing reference that pays off later is still a confusing
+   reference while the reader holds it.
 3. **Every term earns its place, and the page makes it clear.** A coined or
    foreign word stays only when it does a job the plain word can't: it names
    something the reader's world has no word for, or its strangeness is the
@@ -56,12 +61,13 @@ default tone for every stage, from ideation on.
    can open a question instead of closing one.
 7. **Names come from the world.** Derive them from the culture, language and
    history the story has built.
-8. **Inference pays off.** The reader may be asked to work things out, and
-   working them out is part of the pleasure. But every load-bearing fact
-   (the novum's mechanism, the stakes, the twist, why the people with power
-   did what they did, and what the change means beyond the main
-   characters) is made explicit on the page eventually, so a
-   reader who didn't work it out still gets the payoff.
+8. **Inference is for the small things.** The reader may be asked to work
+   things out, and some of that is pleasure: a character's motive, subtext,
+   what a gesture means. But a load-bearing fact (the novum's mechanism,
+   the stakes, the twist, why the people with power did what they did, and
+   what the change means beyond the main characters) is never left to
+   inference. The setup facts are explicit when first needed (rule 2); a
+   twist is explicit at its reveal.
 9. **Names arrive slowly.** Every named character and invented term arrives
    with its role attached, and the opening scene introduces few of them. A
    reader keeps track of people in scenes with few people in them.

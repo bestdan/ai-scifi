@@ -81,7 +81,9 @@ either to rewrite it with notes or to go on.
 **Task, then:** write the whole story as draft 1, opening from the
 accepted sample.
 - **Length.** Stay within the brief's length range; its top is the hard
-  ceiling. Within it, take the words the payoff ledger needs.
+  ceiling. Within it, take the words the payoff ledger needs. If you must
+  cut, cut elsewhere: the explanations of new things at their first
+  appearance (style guide, rule 2) are the last words to go.
 - **Title.** Choose your own; a working title is only a placeholder.
 - **Voice and form.** Use the voice the bible sets, and any headings or
   formal device the outline specifies.
