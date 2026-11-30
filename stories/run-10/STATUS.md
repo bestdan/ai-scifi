@@ -2,7 +2,7 @@
 
 - **Gate mode:** proxy. The human decides stages 0 and 10; the
   orchestrator decides the rest by proxy.
-- **Current stage:** 10 (debrief), awaiting the human's read
+- **Current stage:** done. Landed on main after the stage 10 debrief.
 - **Next action:** the human reads `final.md`; then the stage 10 debrief. Only the human lands the story.
 
 ## Drafter notes for next time
@@ -36,6 +36,7 @@ Seed issue #51 (https://github.com/bestdan/ai-scifi/issues/51), filed
 | 7 Review (round 2) | 2026-11-26 | orchestrator (proxy) | Gate **fail** on draft 2 (5,824 words). Who's who got it; Premise, Why, Twist, Ending, Reach partial (omits); Stakes partial (errs); Terms missed (lattice, register, hogget, mantle, the Gathering, deuterium). Lost-list down from 13 to 8. Lenses rose: Le Guin 4/4/4/4/4/3, Watts 4/4/–/4/3/–, Asimov 4/3/3/–/3/3, Chiang –/4/3/–/–/3 | Grader's result accepted. No row changed grade except Stakes (omits to errs, a misreading of the new temptation paragraph). Several omitted facts are stated plainly on the page ("I'm visible to it only while a promise to it is open"; "It hasn't got a word for I"; the delegates still playing the dual), so it is mostly reader variance. Tone: reader's answer in `comprehension.md` | none |
 | 8 Loop cap | 2026-11-26 | orchestrator (proxy) | **Proceed to stage 9; no draft 3.** Eleven page-closable fixes go to polish as required items; the unclosed rows are logged under Gate failures | Second consecutive gate failure. Consultant: B at 80%. Every remaining lens note is fixable by a sentence inside an existing beat; the omissions are about facts already on the page; run-09's precedent | A narrow round 3 with replacement paragraphs |
 | 9 Polish (sign-off) | 2026-11-26 | orchestrator (proxy) | **The story is ready.** `final.md` is 5,798 words; EPUB built | Gemini polished against 12 required items. Final gate fails on Premise, Twist and Reach (partial, omits) and Terms (lattice; Otahuhu, a place name), but Stakes, Why, Ending and Who's who are now got it (Stakes and Ending up from draft 2). Per stage 9 step 5, every failing row already failed on draft 2 and came through the loop cap, so nothing is restored; Terms also failed on draft 2. Tone: reader "wry, warm, tender" | Another stage 8 round (declined: the loop cap's decision stands) |
+| 10 Landing | 2026-11-30 | human | **Land.** Debrief in `debrief.md` | Human: Felt 4, Craft 4; check got Stakes, Why, Twist, Ending, Reach, partial on Premise. Main note: setup too thin for the premise at this length; explain novums explicitly. Process change to follow as its own PR | Don't land yet |
 
 ## Polish spot-check decisions
 - **Asimov:** applied 1 (the empty-chair calls stop once open *you* promises sit at his address). Declined 2 ("ten years" is his long habit of hearing the door, not the five-year text record) and 3 ("Concluding, wrongly" would tip the twist a scene early).
