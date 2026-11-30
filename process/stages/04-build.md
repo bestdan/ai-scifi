@@ -27,6 +27,10 @@ Don't pass `model:`.
      reports the novum, however well, reads as flat.
    - **The world list.** Three to five facts of daily life the premise rests
      on, in plain words, under "What the reader needs about the world".
+     Each names the scene, near its first appearance, where it is
+     explained outright (style guide, rule 2). One of them is why the
+     protagonist is here at all: run-10's reader never learned why a human
+     held the Listener's office.
    - **A reason for every rule.** Each of the novum's rules, and each limit
      the plot leans on (a delay, a boundary, a thing the system can't see),
      has an in-world reason: why it is this way and not the obvious simpler
