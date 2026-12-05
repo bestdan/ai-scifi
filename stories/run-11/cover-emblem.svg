@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" data-palette="brick">
-<circle cx="500" cy="500" r="330"/>
-<circle cx="500" cy="500" r="300" stroke-width="6"/>
-<rect x="455" y="96" width="90" height="56" rx="12"/>
-<line x1="440" y1="124" x2="150" y2="124"/>
-<polyline points="210,84 150,124 210,164"/>
-<rect x="455" y="848" width="90" height="56" rx="4"/>
-<line x1="560" y1="876" x2="850" y2="876"/>
-<polyline points="790,836 850,876 790,916"/>
-<circle cx="500" cy="500" r="40"/>
+<circle cx="500" cy="665" r="235"/>
+<circle cx="500" cy="665" r="210" stroke-width="6"/>
+<rect x="455" y="402" width="90" height="56" rx="12"/>
+<line x1="440" y1="430" x2="170" y2="430"/>
+<polyline points="225,392 170,430 225,468"/>
+<rect x="455" y="872" width="90" height="56" rx="4"/>
+<line x1="560" y1="900" x2="830" y2="900"/>
+<polyline points="775,862 830,900 775,938"/>
+<circle cx="500" cy="665" r="30"/>
 </svg>
