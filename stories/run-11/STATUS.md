@@ -2,8 +2,8 @@
 
 - **Gate mode:** proxy. The human decides stages 0 and 10; the
   orchestrator decides the rest by proxy.
-- **Current stage:** 5 Structure.
-- **Next action:** write the outline, then the stage 5 panel.
+- **Current stage:** 6 Draft.
+- **Next action:** start the Gemini drafter on the tone sample.
 
 ## Drafter
 Stages 6, 8 and 9 use **Gemini 4 Neon (XHigh)** through `~/.local/bin/agy`
@@ -28,6 +28,7 @@ Seed issue #41 (https://github.com/bestdan/ai-scifi/issues/41), filed
 | 2 Audit | 2026-12-04 | orchestrator (proxy) | Shortlisted four distinct cores: A Counterweight (rajaniemi/Counterweight × vinge/Datum, 37); B Heft (le-guin/Heft × asimov/Dawnward, 35); C The Bare Number (le-guin/The Bare Number × lem/Change Order, Year 800, 34); D Wages in Molybdenum (tchaikovsky, 32) | Top-5 entries 2 and 3 reuse Counterweight, and 4 reuses Heft, so they're skipped. Wages taken over Width of Now (33) because Width leaves the crew as plural people behind (audit seed fit) and Wages is the more Weir-shaped forensic chain. Chiang's cards excluded: their physics is deliberately false against the brief's hard-science note | egan/The Width of Now (33) |
 | 3 Synthesize | 2026-12-04 | orchestrator (proxy) | A, Counterweight (rajaniemi/Counterweight × vinge/Datum), with six conditions (in `03-synthesis.md`): stated ring mass and width with the tolerance derived from them; Oort-cloud destination; a friendship conducted only across the lag; the light-lag sign as the twist; the friend's staying forced by hardware; the friend's reason to refuse | Mean rank 1.25 (first for Banks, Vinge, Cartographer; second for Chiang); strong on all three seed lines; uncharted at N5; reader-profile pull for reasoning as the way through. Consultant 85% on A | B, Heft (mean rank 2.5) |
 | 4 Build | 2026-12-04 | orchestrator (proxy) | Bible approved after the stress test; all must-fix notes resolved (stress-test log in the bible) | The notes converged on the physics (spin-up energy, the slide's momentum account, the Walkout's scale, a spinning ship, a 24-hour day), on the clock offset (now a known custom, Far time, with the twist a double conversion of courtesy), on the false 'every leaver needs a stayer' (now a stayer or a second ship), and on the people who pay (children aboard, Dagny staying, Pim on the Far side) | A second stress-test round (declined: the stage 5 panel sees the fixes in use) |
+| 5 Structure | 2026-12-04 | orchestrator (proxy) | Outline approved after revision: seven scenes, about 12,200 words, with messages stamped in two clocks and two short documents. All must-fix notes resolved (its Stage 5 lens notes) | The notes converged on the twist's fairness (two customs planted, a one-way lateness joke, the instant sent bare, a fair-play table), on a repeated 'someone stays' question (ask and yes merged; Dagny folded into the sums; the call-off offer cut; the ticket learned only after the drop), on scale felt twice, and on why the Keel doesn't read the plan | Keeping nine scenes with the soil scene standalone (declined: it repeated the cost question) |
 
 ## Seed stock
 - B, Heft: gravity rising across lifetimes as age-grade, with the settlers' dawnward glasshouses braking the spin.
@@ -41,6 +42,7 @@ Seed issue #41 (https://github.com/bestdan/ai-scifi/issues/41), filed
 | 2 Audit | ~145k | cartographer |
 | 3 Synthesize | ~340k | four critics and a consultant |
 | 4 Build | ~300k | five critics |
+| 5 Structure | ~190k | three critics |
 
 ## Open questions
 - none
