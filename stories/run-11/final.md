@@ -8,7 +8,7 @@ The hatch topped an old assay trap beside Kettle's sealed drop well, a shaft pun
 
 The bottom gate folded back onto black sky, the ring's whole floor blocking the star overhead. My lamp caught the wrench's chipped yellow crib paint for a second as it dropped straight down into the dark without a sound.
 
-I am writing this a few weeks into the coast, for you kids who will grow up on the world we mean to hollow out of a comet and never set a boot on the ring we left behind. Here is the whole trick, and the whole crime. Anything let go through the ring's floor leaves the star for nothing, which is why launching is forbidden and watched for by the Keel, the one office both halves of the ring answer to. A lone drop kicks the ring off centre, and the Keel measures the kick; as we learned the hard way, the only cover is a matching drop at the Closing (the point directly opposite us on the far side of the ring, where the two building fronts met in year ninety-six) at the exact same moment and thrown by hand by someone who then stays behind.
+I am writing this a few weeks into the coast, for you kids who will grow up on the world we mean to hollow out of a comet and never set a boot on the ring we left behind. Here is the whole trick, and the whole crime. Anything let go through the ring's floor leaves the star for nothing, which is why launching is forbidden and watched for by the Keel, the one office both halves of the ring answer to. A lone drop kicks the ring off centre, and the Keel measures the kick; the only cover is a matching drop, thrown by hand at the exact same moment by someone who then stays behind, at the Closing: the point directly opposite us, where the two building fronts met in year ninety-six.
 
 Picture a ribbon of floor ten kilometres wide and 940 million kilometres around, circling a sun-like star at Earth's distance. Gravity is spin: at 1,083 kilometres a second, the floor turns every ten days to put four-fifths of Earth's pull in your boots, while huge orbiting shades inside the ring block the starlight to give you twenty-four-hour days and nights. Collector fields a hundred times the floor's width caught starlight to drive motors pushing against the star's magnetic field, borrowing its spin a sliver a year; the floor itself was cast from the founders' recipe, the one thing nobody alive can improve. Eight hundred years into a thousand-year build, our crew was still laying soil and bolting baffles for settlers due at year 1000, who under the Charter would own the ring while we stayed on as guests.
 
@@ -46,7 +46,7 @@ I finished the flatbread and got up, my knees popping louder than the bleed valv
 
 We walked past the sealed collar of Kettle's drop well and stepped off the lit catwalk into the dark girder void behind it, where the drum waited in blue shadow.
 
-You kids are living inside its shell right now, with scuffed linoleum in the mess and condensation dripping off the overhead ducts, so by the time we reach the comets it will feel like home. Down under Kettle's floor it looked like a sleeping grey whale: a cylinder forty metres across and twice as long, slung on chain hoists I had rigged from condemned tankage and night shifts for thirty years. I am a rigger. If it is heavy and under the floor, it is mine.
+You kids are living inside its shell right now, with scuffed tallow-sealed decking in the mess and condensation dripping off the overhead ducts, so by the time we reach the comets it will feel like home. Down under Kettle's floor it looked like a sleeping grey whale: a cylinder forty metres across and twice as long, slung on chain hoists I had rigged from condemned tankage and night shifts for thirty years. I am a rigger. If it is heavy and under the floor, it is mine.
 
 While I checked the spinward chain block, the hundred-thousand-tonne cradle gave a low, dry wooden creak as the steel settled into its bearings. There is no better sound than a heavy load finding its true centre on clean iron. I laid my bare palm against the cold plate just to feel it hold.
 
@@ -401,7 +401,7 @@ I shook my head. "No, Dag. Keep it here. You sure you won't take a berth? Bert w
 
 She walked back out into the night street and pulled the oak door shut behind her.
 
-Every dead builder on the ring went back into the compost beds that fed the soil terraces; the beds the terraces grow in were literally fed by our own people. That was why dropping mass through the hull felt to Dagny and Ilse like digging up a graveyard to patch a boat.
+Every dead builder on the ring went back into the compost beds that fed the soil terraces. That was why dropping mass through the hull felt to Dagny and Ilse like digging up a graveyard to patch a boat.
 
 Bert carried Dagny's crock reverently to the scale and logged *4.6 kg: Kettle soil (non-negotiable)* beneath Ilse's seeds. He took off his spectacles to rub the bridge of his nose with a tired sigh.
 
@@ -432,7 +432,7 @@ I was wiping grease off the slip-hook pins when Tamsin came briskly down the gan
 
 Before Tamsin even reached the bottom rung, Marta Quell climbed down the far ladder carrying a heavy iron pressure-seal collar she had stayed up half the night welding for our upper hatch. She set it on my workbench, met my eye without asking a third time, and wiped her sleeve across her forehead. "Double-bevelled inside and out," she said quietly. "The weld'll hold past the comets. Safe coast, Master Ade." Then she turned and climbed back up to Kettle's floor while Bert stood beside his scale staring hard at his boots.
 
-"Tell me about the sixty tonnes, Bert," Tamsin said without even saying good afternoon. "Because if we're still forty tonnes heavy, I'm not letting anyone strap in."
+"Tell me about the sixty tonnes, Bert," Tamsin said without even saying good afternoon. "Because if we're still sixty tonnes heavy, I'm not letting anyone strap in."
 
 "Gone," Bert said proudly, tapping the brass dial of the main hoist scale. "Every last illicit kilogram. The upright piano is sitting back in the pipefitters' parlour upstairs. The grandmother tried to hit me with a broom when we carried it up the stairs, which I consider a small price for orbital stability. The benchtop lathe is bolted back to Kettle's shop floor, the treadle looms stayed behind, and every household is down to one weighed jar of preserves."
 
@@ -442,7 +442,7 @@ Tamsin leaned in to read the dial herself. "Ninety-nine thousand nine hundred an
 
 Tamsin exhaled, her shoulders dropping half an inch. "Alright. Mass is clean. Now I want a full read-back from Ilse before dark. Final slag mass and the exact release hour, written out in both clocks."
 
-I pulled my rag through my fingers and grinned. "Tam, I've traded letters with Ilse Sarno since twenty-five years before you were born. She knows how to read four digits off a slip."
+I pulled my rag through my fingers and grinned. "Tam, I've traded letters with Ilse Sarno since twenty-six years before you were born. She knows how to read four digits off a slip."
 
 "And you dropped four hall wrenches into interstellar space last week, Granddad," Tamsin replied crisply. "Send the read-back request. Both clocks, written out. I'm not throwing four hundred people through the floor on a handshake."
 
@@ -557,7 +557,7 @@ One last stamp later, the shortest message of the whole afternoon curled warm of
 >
 > 03:12:00 Far = 03:29:00 Origin. Locked. See you on the far side of the dark, old man.
 
-I tucked that last strip beside her first angry yes. Down under the girders, four hundred people waited for morning on the ninth, while half a billion kilometres around the floor my oldest friend prepared to stand alone in the cold with grease pencil on her wrist; if everything went right tomorrow morning, she would stay on that floor for good and we would never once stand in the same room.
+I tucked that last strip beside her first angry yes. Down under the girders, four hundred people waited for morning on the ninth, while half a billion kilometres around the floor my oldest friend prepared to stand alone in the cold with grease pencil on her wrist; if everything went right on the morning of the ninth, she would stay on that floor for good and we would never once stand in the same room.
 
 ## VI
 
@@ -735,13 +735,13 @@ At ten minutes before six on the ship's Origin clock, nearly eight hours after I
 
 I sat in that tiny steel room for three hours with the paper strip flat across my palms, unable to punch a single letter back. I thought of the tidy version I had carried in my head during the countdown: Ilse pulling the red bar smooth on the tick of zero three twelve like an illustration in a rigging manual. I had made up an easy pull so I wouldn't have to picture a sixty-eight-year-old woman braced against rusted iron for twenty-two seconds in the dark and swearing while our drum cleared the shaft without her.
 
-There is no brake pedal at a thousand kilometres a second. A hundred-thousand-tonne drum does not turn around because an old man finally learns what his asking cost. Twenty-five years ago I had cancelled a rail berth for a master-rigger's brass badge, calling myself sensible; six weeks ago she had cancelled hers without telling me a word, so I would never have to weigh seeing her face against four hundred people under Kettle's floor. All I could give her back now was slow letters across a widening dark where neither of us would ever hear the other laugh in the same hour again.
+There is no brake pedal at a thousand kilometres a second. A hundred-thousand-tonne drum does not turn around because an old man finally learns what his asking cost. Twenty-five years ago I had cancelled a rail berth for a master-rigger's brass badge, calling myself sensible; nine weeks ago she had cancelled hers without telling me a word, so I would never have to weigh seeing her face against four hundred people under Kettle's floor. All I could give her back now was slow letters across a widening dark where neither of us would ever hear the other laugh in the same hour again.
 
 Near nine o'clock I finally typed a short, plain reply, without a single joke in it, telling her how sorry I was and how glad I was that Pim had made the tea. I hit dispatch and watched the signal vanish back toward a star that now looked like any other bright speck in the dark.
 
 Then I walked out into the mess hall to get some air.
 
-Under the growth lamps, the forty grams of Ilse's tomato shoots looked bright green against Dagny's dark Kettle loam. Across the room, Kofi and Remi stood toe-to-toe behind a chalk line on the scuffed linoleum, arguing over who got first throw at the new cork board, while Bert hovered behind them with his clipboard, reminding them they still only had seventy-two grams of brass darts until the machine shop came online.
+Under the growth lamps, the forty grams of Ilse's tomato shoots looked bright green against Dagny's dark Kettle loam. Across the room, Kofi and Remi stood toe-to-toe behind a chalk line on the scuffed tallow-sealed decking, arguing over who got first throw at the new cork board, while Bert hovered behind them with his clipboard, reminding them they still only had seventy-two grams of brass darts until the machine shop came online.
 
 "Uncle Hollis!" Kofi called out, spotting me in the doorway. "Tell Remi you have to stand behind the seam for a proper league!"
 
@@ -760,6 +760,6 @@ A week later, on day forty-eight, another short slip rolled out of the comms bay
 >
 > Got your letter, old man. Stop moping; you've got four hundred people to steer into an ice cube, and I don't need guilt mailed back from the outer dark. Pim still glares at me over breakfast and still pours the tea. The balcony tomatoes are already setting fruit; tell Kofi and Remi to leave theirs alone until the stems thicken. As for your recipe, it is still sitting inside my iron well-house drawer, and the key is still hanging on a nail right beside my well log, where I have to look at it every morning before shift.
 
-The two stamps printed across the top of that yellow strip sit hours apart now, stretching wider with every day of our coast until, by the time our magnetic sail bites the thin wind among the comets, a single round trip from ask to answer will take weeks. Far back along the shrinking light of our star, my oldest friend stands in a cold gallery beside a key hanging on a nail next to her logbook and holds a decision for everyone left on the floor.
+The SENT and RECEIVED times printed across the top of that yellow strip sit hours apart now, stretching wider with every day of our coast until, by the time our magnetic sail bites the thin wind among the comets, a single round trip from ask to answer will take weeks. Far back along the shrinking light of our star, my oldest friend stands in a cold gallery beside a key hanging on a nail next to her logbook and holds a decision for everyone left on the floor.
 
 Still, I poured myself a mug of bad rye coffee, sat down at the punch, and started writing back.
