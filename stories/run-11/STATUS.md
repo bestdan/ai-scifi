@@ -2,8 +2,8 @@
 
 - **Gate mode:** proxy. The human decides stages 0 and 10; the
   orchestrator decides the rest by proxy.
-- **Current stage:** 2 Audit.
-- **Next action:** the Cartographer audits the idea cards.
+- **Current stage:** 3 Synthesize.
+- **Next action:** the stage 3 panel critiques the four premises.
 
 ## Drafter
 Stages 6, 8 and 9 use **Gemini 4 Neon (XHigh)** through `~/.local/bin/agy`
@@ -25,7 +25,9 @@ Seed issue #41 (https://github.com/bestdan/ai-scifi/issues/41), filed
 | Stage | Date | Decided by | Decision | Reasons | Runner-up |
 |---|---|---|---|---|---|
 | 1 Ideate | ~700k | ten lens-ideators |
+| 2 Audit | ~145k | cartographer |
 | 0 Brief | 2026-12-04 | the human | Approved: novelette 7,500–15,000, proxy, F3, tone Weir-style hard-science problem-solving carried by funny competent characters, seed from #41 with a seed-adherence line, 3 cards per lens, default panels, Gemini drafts and polishes (Neon XHigh, after Argon proved unavailable) | The human chose the seed from the backlog, set the length and the drafter, and approved the brief | Long short story, 5,000–7,500 words (declined by the human) |
+| 2 Audit | 2026-12-04 | orchestrator (proxy) | Shortlisted four distinct cores: A Counterweight (rajaniemi/Counterweight × vinge/Datum, 37); B Heft (le-guin/Heft × asimov/Dawnward, 35); C The Bare Number (le-guin/The Bare Number × lem/Change Order, Year 800, 34); D Wages in Molybdenum (tchaikovsky, 32) | Top-5 entries 2 and 3 reuse Counterweight, and 4 reuses Heft, so they're skipped. Wages taken over Width of Now (33) because Width leaves the crew as plural people behind (audit seed fit) and Wages is the more Weir-shaped forensic chain. Chiang's cards excluded: their physics is deliberately false against the brief's hard-science note | egan/The Width of Now (33) |
 
 ## Seed stock
 - none yet

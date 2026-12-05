@@ -38,7 +38,8 @@ drifted from what the human asked for.
   a clerk's office, a tribunal, a reader panel, a comprehension gate, a
   wording office. calibration-01 (the certifier's dilemma, 7 cards),
   calibration-02 (6), run-02 (8), run-03 (5), run-06 (10), run-08 (3),
-  run-09 (3). The strongest attractor there is. Hard.
+  run-09 (3), run-11 (1, a genome audit named as the obstacle). The
+  strongest attractor there is. Hard.
 - **Law, votes, quorums and consent as the frame.** calibration-01 (8),
   calibration-02 (10), run-06 (consent after the fact, 4), run-08 (charters
   and fostering law, 4). Hard.
@@ -88,7 +89,8 @@ drifted from what the human asked for.
   on a vital sign). run-10, 7 cards across 6 lenses.
 - **Death by completion:** the obligation discharged, paid off early,
   merged away or given a known end date, so keeping it perfectly ends it.
-  run-10, 5 cards across 5 lenses.
+  run-10, 5 cards across 5 lenses; run-11, 1 card (a perfect closure that
+  ends a mind's relation to its star). Hard.
 - **The companion enrolled as a party:** the hired outsider's own
   promises, speech, body chemistry, love or mere presence register in the
   thing being tended, so the job turns into membership. run-10, 8 cards.
@@ -101,6 +103,43 @@ drifted from what the human asked for.
   hired because nobody owns their language and they hold no stake, or
   because they think at a speed between a fast species and a slow one.
   run-10, 8 cards on these two answers.
+- **Two building fronts that won't match where they meet:** a structure
+  begun at one point and grown or built both ways, whose halves disagree
+  in strain, form, datum or length at the closing joint. run-11, 5 cards
+  across 5 lenses; two of them near-duplicates (a templated solid, one
+  front gone strange, scrap or reseed before the seam).
+- **The absent client read through its specifications:** a remote, slow
+  or posthuman commissioner known only by change orders, spec deltas,
+  tolerances or a padded schedule, and the crew reverse-engineer its
+  intent. run-11, 5 cards; two blind lenses titled a card "Change Order".
+  Charted in print too (Watts's Sunflower cycle).
+- **A wave or resonance running round the structure and growing:** a
+  traffic wave, a standing hump, a drift mode, a critical speed, an
+  aliased oscillation. run-11, 5 cards across 4 lenses.
+- **One self copied around the structure, held together against light
+  lag:** a mind in thousands of stations, kept the same by lockstep or by
+  sameness, and the one copy that falls out of step. run-11, 2 cards, both
+  from the same assigned pull; charted in print (*Ancillary Justice*, the
+  Bobiverse).
+- **Selection on the builder machines breeds a trait nobody designed:**
+  bred, culled or self-copying builders whose heredity rewards the wrong
+  thing, or the right thing for a reason nobody can read. run-11, 4 cards.
+- **The structure grown rather than built:** templating solids, formative
+  stone, fungal networks, living lattices, bred weaves. run-11, 5 cards
+  across 4 lenses.
+- **The fault is the people's own affection, summed over centuries:** a
+  habit of care (rescuing, facing dawn, keeping a loved moon, living on
+  what was scheduled to go) turns out to be the physical cause of the
+  failure. run-11, 4 cards across 3 lenses. Distinct from "Kindness that
+  harms", which games a readout.
+- **The finished work shuts out its builders:** completing the job makes
+  the result physically uninhabitable for the people who built it (their
+  bodies can't take its gravity, their town is its propellant, they become
+  guests at handover). run-11, 6 cards, and one lens's obvious card.
+- **Age reckoned by the conditions of one's birth year:** a quantity that
+  rises steadily through the job (gravity, here) becomes a person's
+  age-grade, kin group or cause of death. run-11, 2 cards that derived the
+  same curve blind, and a third lens's shared physics.
 
 ## Protagonists
 
@@ -123,7 +162,8 @@ drifted from what the human asked for.
 ## Endings and moves
 
 - **The flawed human beats the smooth machine.** run-04, about 7 cards.
-- **The elder knew all along.** run-03.
+- **The elder knew all along.** run-03, run-11 (an alloy that kept the
+  designer's true schedule while managers padded it). Hard.
 - **A hidden sacrifice of the Magi's shape.** run-02, three of four
   premises.
 - **The founders chose it,** as the explanation of a world. run-05.
@@ -163,7 +203,8 @@ Kofi and Dariusz each led two cards from blind lenses in run-10.
   *Infomocracy* on about nine cards, whatever the nearest work really was.
   run-08 cited the Strugatskys' Progressors on about nine and Banks's
   Contact on six. run-09 cited Chiang's "The Lifecycle of Software Objects"
-  on 11 of 33. Hard.
+  on 11 of 33. run-11 cited Niven's *Ringworld* or *The Ringworld
+  Engineers* on 13 of 30. Hard.
 - **The brief's tone played back.** Cards describe the protagonist in the
   brief's register words ("dry, overqualified", "deadpan, reluctant")
   instead of leaving the register to the prose. run-08, about 20 cards.
