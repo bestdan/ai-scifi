@@ -2,8 +2,8 @@
 
 - **Gate mode:** proxy. The human decides stages 0 and 10; the
   orchestrator decides the rest by proxy.
-- **Current stage:** 7 Review (round 3).
-- **Next action:** review draft 3 (fresh first-reader, Chiang, Le Guin, gate); then stage 9 whatever the gate says.
+- **Current stage:** 9 Polish.
+- **Next action:** Gemini polishes draft 3 into `final.md` (replacement paragraphs); then Asimov and Rajaniemi spot-checks, the final gate, the emblem, the EPUB.
 
 ## Drafter
 Stages 6, 8 and 9 use **Gemini 4 Neon (XHigh)** through `~/.local/bin/agy`
@@ -37,6 +37,7 @@ Seed issue #41 (https://github.com/bestdan/ai-scifi/issues/41), filed
 | 7 Review draft 2 | 2026-12-04 | orchestrator (proxy) | Comprehension gate **fail** (second in a row). Grader: Ending and Reach now got it; Why, Who's who got it; Premise partial (omits), Stakes partial (errs: 'nobody ever leaves', which echoes draft lines 278 and 713), Twist partial (omits the mechanism); Terms missed (stamp recalled as the header etymology; Origin/Far time loose; shades, crib). Lost-list entries on Premise (1, 3), Stakes (7, 12, 13), Twist (9–11, 15) and Ending (19, 20) bar the dramatised-partial rule. Lenses: Le Guin Weight, Structure, Character 4; Chiang Weight, Consequence 4; Asimov 3s. All three converge on section III explaining the clocks before showing them | Loop cap: consultant asked | Proceed straight to stage 9 |
 | 8 Loop cap | 2026-12-04 | orchestrator (proxy) | Consultant (70%): take one more round, limited to section III's clock passage, the stamp gloss, the Stakes wording and minor terms, because the worst misses trace to specific sentences, and last round's targeted items closed Ending and Reach; it puts a full pass at about 30%. Taken, with a hard stop: stage 9 follows round 3 whatever the gate says, and open rows go under Gate failures. Plan rewritten (5 items) | Gemini round 3 | Stage 9 now (runner-up; the twist's setup would ship unread) |
 | 8 Draft 3 | 2026-12-04 | orchestrator (proxy) | Draft 3 spliced (22 lines replaced, 4 deleted): 13,574 words of story text, 13,668 with headings; 0 lint errors. III now runs: stamp as round trip, the two clocks in one sentence, a 2-sentence Charter order, the Near courtesy through the 20:00 appointment, the slip pair, then the Thursday joke worked through both customs in numbers (Hollis tells it in hindsight, 'though at the time I never stopped to ask'). Trade-off accepted: the reader can now see the mechanism before V; the reveal becomes Hollis catching up, which is what the plan asked | Review round 3 | none |
+| 7 Review draft 3 | 2026-12-04 | orchestrator (proxy) | Gate **fail** (third round). Grader: Why, Who's who got it; Premise, Stakes, Twist, Reach partial (omits); Ending partial (errs: grader says the reader invented the 0.3 mm cause, though the answer's 'a few seconds late on the stuck lever' matches the page; I may not raise a grade, so it stands); Terms missed (the Closing, the Origin, which half is which). Rows moved between readers (Ending and Reach got it in round 2, partial here): reader variance, not text regression, since III and the stakes lines were the only changes. Lenses: Le Guin 3/4/4/4/3/3 unchanged; Chiang Weight 4, Structure 3, Consequence 4; Chiang says III's hindsight gloss now gives away V. Loop cap hard stop: proceed to stage 9 | Stage 9 | A fourth round (declined: the cap set at round 2 and a 30% pass estimate) |
 
 ## Seed stock
 - B, Heft: gravity rising across lifetimes as age-grade, with the settlers' dawnward glasshouses braking the spin.
@@ -57,6 +58,17 @@ Seed issue #41 (https://github.com/bestdan/ai-scifi/issues/41), filed
 | 8 Draft 2 | Gemini 399,633 cumulative in the conversation (this turn +80,452) | spliced by the orchestrator |
 | 7 Review draft 2 | Claude ~610k (first-reader 67k, grader 42k, three lenses 327k, consultant 54k, orchestrator ~120k) | |
 | 8 Draft 3 | Gemini 485,733 cumulative in the conversation (this turn +86,100) | spliced by the orchestrator |
+| 7 Review draft 3 | Claude ~430k (first-reader 67k, grader 41k, two lenses 178k, orchestrator ~140k) | |
+
+## Gate failures
+Rounds 1–3 failed the comprehension gate; the stage 8 loop cap let the story through after round 3 (consultant, 70%). Unclosed on draft 3:
+- **Premise** partial (omits the ban and the free exit); lost-list 2, 4.
+- **Stakes** partial (omits Ilse tried, and the success case where they never meet); lost-list 9.
+- **Twist** partial (omits that the plan's instant was converted twice); lost-list 7, 8, 10, 11.
+- **Ending** partial (errs, per the grader); none on the lost-list.
+- **Reach** partial (omits who decides for everyone); lost-list 14.
+- **Terms** missed: the Closing, the Origin, which half is which.
+Structural notes left open by the cap: section I's ring-numbers wall (Le Guin), the Reach choice in VII narrated rather than staged (Le Guin, Chiang), and III's hindsight gloss pre-empting V (Chiang).
 
 ## Open questions
 - none
