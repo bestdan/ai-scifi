@@ -3,7 +3,7 @@
 - **Gate mode:** proxy. The human decides stages 0 and 10; the
   orchestrator decides the rest by proxy.
 - **Current stage:** 6 Draft.
-- **Next action:** start the Gemini drafter on the tone sample.
+- **Next action:** Gemini writes draft 1.
 
 ## Drafter
 Stages 6, 8 and 9 use **Gemini 4 Neon (XHigh)** through `~/.local/bin/agy`
@@ -11,7 +11,7 @@ Stages 6, 8 and 9 use **Gemini 4 Neon (XHigh)** through `~/.local/bin/agy`
 conversation, per `dev_docs/external-drafter.md`. Gemini 4 Argon is no
 longer offered as a standalone model in agy 1.5.24; on 2026-12-04 the human
 chose Neon XHigh over the Claude `drafter` role and Orchestrator (Argon).
-Conversation ID: not yet started.
+Conversation ID: `a33f1b42-bf88-4234-8de1-2be5eaabf91b`. The agy grants (`just lint`, `wc -w`, `write_file(stories/)`) are in place; inputs are inlined in the prompt.
 
 > **Proxy mode:** this file names the premise once stage 3 decides it. The
 > human doesn't open anything in this story's directory except `final.md`
@@ -29,6 +29,7 @@ Seed issue #41 (https://github.com/bestdan/ai-scifi/issues/41), filed
 | 3 Synthesize | 2026-12-04 | orchestrator (proxy) | A, Counterweight (rajaniemi/Counterweight × vinge/Datum), with six conditions (in `03-synthesis.md`): stated ring mass and width with the tolerance derived from them; Oort-cloud destination; a friendship conducted only across the lag; the light-lag sign as the twist; the friend's staying forced by hardware; the friend's reason to refuse | Mean rank 1.25 (first for Banks, Vinge, Cartographer; second for Chiang); strong on all three seed lines; uncharted at N5; reader-profile pull for reasoning as the way through. Consultant 85% on A | B, Heft (mean rank 2.5) |
 | 4 Build | 2026-12-04 | orchestrator (proxy) | Bible approved after the stress test; all must-fix notes resolved (stress-test log in the bible) | The notes converged on the physics (spin-up energy, the slide's momentum account, the Walkout's scale, a spinning ship, a 24-hour day), on the clock offset (now a known custom, Far time, with the twist a double conversion of courtesy), on the false 'every leaver needs a stayer' (now a stayer or a second ship), and on the people who pay (children aboard, Dagny staying, Pim on the Far side) | A second stress-test round (declined: the stage 5 panel sees the fixes in use) |
 | 5 Structure | 2026-12-04 | orchestrator (proxy) | Outline approved after revision: seven scenes, about 12,200 words, with messages stamped in two clocks and two short documents. All must-fix notes resolved (its Stage 5 lens notes) | The notes converged on the twist's fairness (two customs planted, a one-way lateness joke, the instant sent bare, a fair-play table), on a repeated 'someone stays' question (ask and yes merged; Dagny folded into the sums; the call-off offer cut; the ticket learned only after the drop), on scale felt twice, and on why the Keel doesn't read the plan | Keeping nine scenes with the soil scene standalone (declined: it repeated the cost question) |
+| 6 Tone sample | 2026-12-04 | orchestrator (proxy) | Sample accepted (861 words). Cold reader: "wry, patient, fond". Banks lens: Match yes | Carried into the draft: keep the comedy alive through the number-heavy paragraphs; set up the Keel, the Far half and Ilse before they're leaned on; fix the slide's first-hour figure to the bible's (a millimetre in the first hour) | A rewrite of the sample (declined: the tone matched) |
 
 ## Seed stock
 - B, Heft: gravity rising across lifetimes as age-grade, with the settlers' dawnward glasshouses braking the spin.
@@ -43,6 +44,7 @@ Seed issue #41 (https://github.com/bestdan/ai-scifi/issues/41), filed
 | 3 Synthesize | ~340k | four critics and a consultant |
 | 4 Build | ~300k | five critics |
 | 5 Structure | ~190k | three critics |
+| 6 Tone sample | Gemini 114,946 (input 79,071, output 35,875, thinking 30,277); Claude ~80k | first-reader and Banks |
 
 ## Open questions
 - none
