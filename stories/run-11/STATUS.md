@@ -59,6 +59,7 @@ Seed issue #41 (https://github.com/bestdan/ai-scifi/issues/41), filed
 | 7 Review draft 2 | Claude ~610k (first-reader 67k, grader 42k, three lenses 327k, consultant 54k, orchestrator ~120k) | |
 | 8 Draft 3 | Gemini 485,733 cumulative in the conversation (this turn +86,100) | spliced by the orchestrator |
 | 7 Review draft 3 | Claude ~430k (first-reader 67k, grader 41k, two lenses 178k, orchestrator ~140k) | |
+| 9 Polish | Gemini 551,629 cumulative in the conversation (this turn +65,896) | spliced by the orchestrator |
 
 ## Gate failures
 Rounds 1–3 failed the comprehension gate; the stage 8 loop cap let the story through after round 3 (consultant, 70%). Unclosed on draft 3:
