@@ -2,8 +2,8 @@
 
 - **Gate mode:** proxy. The human decides stages 0 and 10; the
   orchestrator decides the rest by proxy.
-- **Current stage:** 8 Revise (round 3, last structural round).
-- **Next action:** Gemini writes draft 3 from `06-revision-plan.md`; then review round 3 (fresh first-reader, Chiang, Le Guin, gate); then stage 9 whatever the gate says.
+- **Current stage:** 7 Review (round 3).
+- **Next action:** review draft 3 (fresh first-reader, Chiang, Le Guin, gate); then stage 9 whatever the gate says.
 
 ## Drafter
 Stages 6, 8 and 9 use **Gemini 4 Neon (XHigh)** through `~/.local/bin/agy`
@@ -36,6 +36,7 @@ Seed issue #41 (https://github.com/bestdan/ai-scifi/issues/41), filed
 | 8 Draft 2 | 2026-12-04 | orchestrator (proxy) | Draft 2 spliced from Gemini's replacement paragraphs (166 lines replaced, 12 deleted, 2 inserted): 13,672 words with headings, 0 lint errors, 74 zinger-closer warnings. Epiphany paragraph, pun, 'great-grandfather', 'eight centuries' and Hollis's residual inference all gone; ending on the key on a nail and the lag. Round 2 panel: Asimov (clock rule, Keel rules), Le Guin (standing on Character; carries the open Character notes), Chiang (lowest score, Consequence 2) | Review round 2 | Full panel again (declined: the plan's open notes sit with these three) |
 | 7 Review draft 2 | 2026-12-04 | orchestrator (proxy) | Comprehension gate **fail** (second in a row). Grader: Ending and Reach now got it; Why, Who's who got it; Premise partial (omits), Stakes partial (errs: 'nobody ever leaves', which echoes draft lines 278 and 713), Twist partial (omits the mechanism); Terms missed (stamp recalled as the header etymology; Origin/Far time loose; shades, crib). Lost-list entries on Premise (1, 3), Stakes (7, 12, 13), Twist (9–11, 15) and Ending (19, 20) bar the dramatised-partial rule. Lenses: Le Guin Weight, Structure, Character 4; Chiang Weight, Consequence 4; Asimov 3s. All three converge on section III explaining the clocks before showing them | Loop cap: consultant asked | Proceed straight to stage 9 |
 | 8 Loop cap | 2026-12-04 | orchestrator (proxy) | Consultant (70%): take one more round, limited to section III's clock passage, the stamp gloss, the Stakes wording and minor terms, because the worst misses trace to specific sentences, and last round's targeted items closed Ending and Reach; it puts a full pass at about 30%. Taken, with a hard stop: stage 9 follows round 3 whatever the gate says, and open rows go under Gate failures. Plan rewritten (5 items) | Gemini round 3 | Stage 9 now (runner-up; the twist's setup would ship unread) |
+| 8 Draft 3 | 2026-12-04 | orchestrator (proxy) | Draft 3 spliced (22 lines replaced, 4 deleted): 13,574 words of story text, 13,668 with headings; 0 lint errors. III now runs: stamp as round trip, the two clocks in one sentence, a 2-sentence Charter order, the Near courtesy through the 20:00 appointment, the slip pair, then the Thursday joke worked through both customs in numbers (Hollis tells it in hindsight, 'though at the time I never stopped to ask'). Trade-off accepted: the reader can now see the mechanism before V; the reveal becomes Hollis catching up, which is what the plan asked | Review round 3 | none |
 
 ## Seed stock
 - B, Heft: gravity rising across lifetimes as age-grade, with the settlers' dawnward glasshouses braking the spin.
@@ -55,6 +56,7 @@ Seed issue #41 (https://github.com/bestdan/ai-scifi/issues/41), filed
 | 7 Review draft 1 | Claude ~760k (first-reader 71k, grader 41k, five lenses 528k, orchestrator ~120k) | |
 | 8 Draft 2 | Gemini 399,633 cumulative in the conversation (this turn +80,452) | spliced by the orchestrator |
 | 7 Review draft 2 | Claude ~610k (first-reader 67k, grader 42k, three lenses 327k, consultant 54k, orchestrator ~120k) | |
+| 8 Draft 3 | Gemini 485,733 cumulative in the conversation (this turn +86,100) | spliced by the orchestrator |
 
 ## Open questions
 - none
