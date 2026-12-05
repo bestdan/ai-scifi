@@ -377,3 +377,50 @@ logged as weather. The last image is their message stamps, the gap growing.
 | Egan | Relay geometry and clamp release | should | Lag given as about 17 min by relay; "the moment" is clamp release |
 | Egan | Arithmetic as argument | could | Scene 5 is Tamsin and Bert arguing |
 | Watts | Confabulating narrator; ending should cost | should | Partly: the stamps let the reader be ahead of Hollis; the growing lag is the cost |
+
+## Amendments at stage 5
+
+These supersede the rows and lines above where they differ.
+
+1. **The two customs (the twist's engine).** *Near custom:* you give a time
+   in the hearer's clock, and you don't say so; saying "your time" implies
+   they can't do sums, which is rude. *Far custom:* a bare time from the
+   Near side is Keel time, because every Keel notice in eight hundred years
+   has come in Origin time, so you convert it. When a Near person gives a
+   Far person a time, it is converted twice, and the Far person turns up
+   seventeen minutes early. So the halves' stereotypes are: the Far half
+   says the Near half is "always late"; the Near half says the Far half
+   "jumps the gun". Both customs are planted in the message scene (Hollis
+   explains his with pride; Ilse states hers in passing).
+2. **The lateness joke runs one way.** For fifty years Ilse has been
+   seventeen minutes early for their weekly talk hour and Hollis
+   seventeen minutes "late". She teases him that he's always late; he tells
+   his readers the Far half jumps the gun. Message headers show the same
+   numerals at both ends for Near-to-Far messages (sent 19:40 Origin,
+   received 19:40 Far), which is why the asymmetry never looks strange.
+3. **The plan's instant.** Hollis sends the bare instant, "03:12 on the 9th",
+   already in Far time, thinking (to his readers) that you don't make a
+   friend do sums. Ilse converts it: 02:55 Far. Her read-back in both clocks
+   shows Origin 03:12 against his plan's Origin 03:29. Hollis's first
+   reading is that she's jumping the gun again; she works it out from her
+   well log, where every Near-sourced time sits in both clocks.
+4. **The messages and the Keel.** The Keel relays and logs every message's
+   header and every command into a well, but the Charter forbids it to read
+   letters, and Thale is scornful of the idea ("three billion words a year
+   of people's mothers"). Hollis and Ilse also write in the rigging-order
+   shorthand of their first misrouted message, which nobody else reads
+   easily. Planted in the Keel scene, used in the message scene.
+5. **The ticket is revealed only after the drop.** Hollis never learns of it
+   while he could still call the drop off. He learns it from her angry reply
+   to the method, in the final scene, along with the fact that she cancelled
+   it the week he asked her. No call-off offer. Ilse's staying was her
+   choice, made silently.
+6. **"Done." arrives about seventeen minutes after the drop** (one-way), not
+   a stamp later.
+7. **Scale.** Thale's display shows the ring as a circle with the wrench's
+   track (logged as a "micrometeoroid") running straight off it; after the
+   drop, from the drum's port, the ring is a thin bright line across the sky
+   with the far side on it, too far to see the well.
+8. **One named refused person:** Marta Quell, a welder, who asked twice and
+   didn't get a seat.
+9. **Dagny** is a beat in the sums scene, not a scene of her own.
