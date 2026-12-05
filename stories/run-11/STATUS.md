@@ -2,8 +2,8 @@
 
 - **Gate mode:** proxy. The human decides stages 0 and 10; the
   orchestrator decides the rest by proxy.
-- **Current stage:** 7 Review (round 2).
-- **Next action:** review draft 2: fresh first-reader, then Asimov, Le Guin and Chiang, and the comprehension gate.
+- **Current stage:** 8 Revise (round 3, last structural round).
+- **Next action:** Gemini writes draft 3 from `06-revision-plan.md`; then review round 3 (fresh first-reader, Chiang, Le Guin, gate); then stage 9 whatever the gate says.
 
 ## Drafter
 Stages 6, 8 and 9 use **Gemini 4 Neon (XHigh)** through `~/.local/bin/agy`
@@ -34,6 +34,8 @@ Seed issue #41 (https://github.com/bestdan/ai-scifi/issues/41), filed
 | 7 Review draft 1 | 2026-12-04 | orchestrator (proxy) | Comprehension gate **fail**. Grader: Premise, Stakes, Twist, Ending, Reach partial (omits); Why and Who's who got it; Terms missed (stamp, Origin, Closing). Dramatised-partial rule: Premise, Stakes, Twist and Ending each have lost-list entries (2, 7, 4–6 and 8, 9 and 11), so none passes; Reach has none and its Shown-in scene (IV, Bert's blue book) is dramatised, so it would pass, but Terms fails the gate alone. Tone: reader 'warm, wry, wistful' matches the brief. Lenses: every Felt/Craft score 3 except Chiang's Consequence 2. Consensus: the kinship slip (all five), the VII epiphany paragraph and the closing pun (four), the clock rule in III, the dropped Reach and Marta | Revise: `06-revision-plan.md`, 33 items | none (a fail goes to stage 8) |
 | 8 Plan for draft 2 | 2026-12-04 | orchestrator (proxy) | Plan approved: 12 comprehension items, 7 consensus, 14 single-lens; frame kept (Chiang's slips-only form is the runner-up); the ticket stays after the drop (bible amendment 5). Bible arithmetic corrected: an unpaired drop slides the ring about 1.3 mm in the first minute and 8 cm in the first hour, not 1 mm in the first hour; 22 s of error gives 0.3 mm/day. Length target 13,800–14,600 | Gemini, same conversation, replacement paragraphs with section budgets | A whole new draft (declined: run-08 showed it overruns length) |
 | 8 Draft 2 | 2026-12-04 | orchestrator (proxy) | Draft 2 spliced from Gemini's replacement paragraphs (166 lines replaced, 12 deleted, 2 inserted): 13,672 words with headings, 0 lint errors, 74 zinger-closer warnings. Epiphany paragraph, pun, 'great-grandfather', 'eight centuries' and Hollis's residual inference all gone; ending on the key on a nail and the lag. Round 2 panel: Asimov (clock rule, Keel rules), Le Guin (standing on Character; carries the open Character notes), Chiang (lowest score, Consequence 2) | Review round 2 | Full panel again (declined: the plan's open notes sit with these three) |
+| 7 Review draft 2 | 2026-12-04 | orchestrator (proxy) | Comprehension gate **fail** (second in a row). Grader: Ending and Reach now got it; Why, Who's who got it; Premise partial (omits), Stakes partial (errs: 'nobody ever leaves', which echoes draft lines 278 and 713), Twist partial (omits the mechanism); Terms missed (stamp recalled as the header etymology; Origin/Far time loose; shades, crib). Lost-list entries on Premise (1, 3), Stakes (7, 12, 13), Twist (9–11, 15) and Ending (19, 20) bar the dramatised-partial rule. Lenses: Le Guin Weight, Structure, Character 4; Chiang Weight, Consequence 4; Asimov 3s. All three converge on section III explaining the clocks before showing them | Loop cap: consultant asked | Proceed straight to stage 9 |
+| 8 Loop cap | 2026-12-04 | orchestrator (proxy) | Consultant (70%): take one more round, limited to section III's clock passage, the stamp gloss, the Stakes wording and minor terms, because the worst misses trace to specific sentences, and last round's targeted items closed Ending and Reach; it puts a full pass at about 30%. Taken, with a hard stop: stage 9 follows round 3 whatever the gate says, and open rows go under Gate failures. Plan rewritten (5 items) | Gemini round 3 | Stage 9 now (runner-up; the twist's setup would ship unread) |
 
 ## Seed stock
 - B, Heft: gravity rising across lifetimes as age-grade, with the settlers' dawnward glasshouses braking the spin.
@@ -52,6 +54,7 @@ Seed issue #41 (https://github.com/bestdan/ai-scifi/issues/41), filed
 | 6 Draft 1 | Gemini 319,181 cumulative in the conversation (draft turn 307,638; notes turn +11,543) | read by the orchestrator |
 | 7 Review draft 1 | Claude ~760k (first-reader 71k, grader 41k, five lenses 528k, orchestrator ~120k) | |
 | 8 Draft 2 | Gemini 399,633 cumulative in the conversation (this turn +80,452) | spliced by the orchestrator |
+| 7 Review draft 2 | Claude ~610k (first-reader 67k, grader 42k, three lenses 327k, consultant 54k, orchestrator ~120k) | |
 
 ## Open questions
 - none
