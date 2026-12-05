@@ -31,9 +31,12 @@
     who know what they are doing.
   - **The drafter is Gemini, not the `drafter` role.** At the human's
     request, stage 6, every stage 8 revision and the stage 9 polish are
-    written by Gemini 4 Argon (`gemini-4-argon-high`) through `agy`, in
-    one resumed conversation, per `dev_docs/external-drafter.md`. Every
-    other role is the usual Claude agent.
+    written by Gemini 4 Neon at XHigh effort (`agy --model "Gemini 4 Neon
+    (XHigh)"`), in one resumed conversation, per
+    `dev_docs/external-drafter.md`. Gemini 4 Argon, which runs 08–10
+    used, is no longer offered as a standalone model in `agy`, and the
+    human chose Neon in its place. Every other role is the usual Claude
+    agent.
   - **The run is unattended.** The orchestrator logs each gate decision,
     with its runner-up, in `STATUS.md`. Nothing the human sees before
     reading reveals the angle.
