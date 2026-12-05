@@ -2,8 +2,8 @@
 
 - **Gate mode:** proxy. The human decides stages 0 and 10; the
   orchestrator decides the rest by proxy.
-- **Current stage:** 9 Polish.
-- **Next action:** Gemini polishes draft 3 into `final.md` (replacement paragraphs); then Asimov and Rajaniemi spot-checks, the final gate, the emblem, the EPUB.
+- **Current stage:** 10 Debrief (story ready).
+- **Next action:** the human reads `final.md` (or the EPUB) and runs the debrief; the branch lands only on the human's word.
 
 ## Drafter
 Stages 6, 8 and 9 use **Gemini 4 Neon (XHigh)** through `~/.local/bin/agy`
@@ -40,6 +40,7 @@ Seed issue #41 (https://github.com/bestdan/ai-scifi/issues/41), filed
 | 7 Review draft 3 | 2026-12-04 | orchestrator (proxy) | Gate **fail** (third round). Grader: Why, Who's who got it; Premise, Stakes, Twist, Reach partial (omits); Ending partial (errs: grader says the reader invented the 0.3 mm cause, though the answer's 'a few seconds late on the stuck lever' matches the page; I may not raise a grade, so it stands); Terms missed (the Closing, the Origin, which half is which). Rows moved between readers (Ending and Reach got it in round 2, partial here): reader variance, not text regression, since III and the stakes lines were the only changes. Lenses: Le Guin 3/4/4/4/3/3 unchanged; Chiang Weight 4, Structure 3, Consequence 4; Chiang says III's hindsight gloss now gives away V. Loop cap hard stop: proceed to stage 9 | Stage 9 | A fourth round (declined: the cap set at round 2 and a 30% pass estimate) |
 | 9 Spot-checks | 2026-12-04 | orchestrator (proxy) | Applied after the final cold reader's first turn (the read was on the pre-spot-check text; none of these touches a graded row's meaning): Rajaniemi 1 (Premise line reordered, every clause kept), 2 (cut 'literally fed by our own people'), 4 (the last section's 'two stamps' → 'SENT and RECEIVED times', since a stamp is the round trip), 5 (linoleum → tallow-sealed decking, twice); Asimov 1 ('tomorrow morning' → 'the morning of the ninth'), 2 ('six weeks ago' → 'nine weeks ago', also Rajaniemi's note), 3 ('twenty-six years before you were born'), and the noted 'forty tonnes heavy' → 'sixty'. Declined: Rajaniemi 3 (cut the second definition of the Origin): the Origin failed the Terms row in rounds 1 and 3, so the repetition earns its place. Kept, Asimov draft-2 note: the bulletin's 'Kettle–Closing axis' is a ledger line. `dli check` passes; final 13,557 words of story text | Final gate | none |
 | 9 Final gate | 2026-12-04 | orchestrator (proxy) | Gate on `final.md` **fail** (fresh reader and grader). Stakes, Ending, Who's who got it; Premise, Twist, Reach partial (omits); Why partial (errs: the reader took the ban as a rule to get the build finished); Terms missed (the Charter). Rule check: Why passed on draft 3 and failed here, but its ledger lines (II, Thale: 'That is why the councils rewrote the Charter...'; III, Ilse's year-212 paragraph) are unchanged by polish except one dropped adjective, so the reader differs, not the text: logged, not restored. The Terms row failed on draft 3 too: logged. Every other failing row failed on draft 3 and came through the loop cap | Sign-off by proxy | none |
+| 9 Sign-off | 2026-12-04 | orchestrator (proxy) | Story marked ready: `final.md` (13,557 words of story text), `cover-emblem.svg` (brick: the ring with two equal drops leaving opposite sides), `Equal and Opposite.epub`. `dli check` passes. Comprehension gate failed every round; the loop cap let it through, and the open rows are under Gate failures for the debrief | Stage 10, human | none |
 
 ## Seed stock
 - B, Heft: gravity rising across lifetimes as age-grade, with the settlers' dawnward glasshouses braking the spin.
@@ -62,6 +63,7 @@ Seed issue #41 (https://github.com/bestdan/ai-scifi/issues/41), filed
 | 8 Draft 3 | Gemini 485,733 cumulative in the conversation (this turn +86,100) | spliced by the orchestrator |
 | 7 Review draft 3 | Claude ~430k (first-reader 67k, grader 41k, two lenses 178k, orchestrator ~140k) | |
 | 9 Polish | Gemini 551,629 cumulative in the conversation (this turn +65,896) | spliced by the orchestrator |
+| 9 Spot-checks and final gate | Claude ~380k (two spot-checks 165k, first-reader 69k, grader 41k, orchestrator ~100k) | |
 
 ## Gate failures
 Rounds 1–3 failed the comprehension gate; the stage 8 loop cap let the story through after round 3 (consultant, 70%). Unclosed on draft 3:
