@@ -2,8 +2,8 @@
 
 - **Gate mode:** proxy. The human decides stages 0 and 10; the
   orchestrator decides the rest by proxy.
-- **Current stage:** 6 Draft.
-- **Next action:** Gemini writes draft 1.
+- **Current stage:** 7 Review.
+- **Next action:** review draft 1 (cold reader, lens critics, comprehension grade).
 
 ## Drafter
 Stages 6, 8 and 9 use **Gemini 4 Neon (XHigh)** through `~/.local/bin/agy`
@@ -30,6 +30,7 @@ Seed issue #41 (https://github.com/bestdan/ai-scifi/issues/41), filed
 | 4 Build | 2026-12-04 | orchestrator (proxy) | Bible approved after the stress test; all must-fix notes resolved (stress-test log in the bible) | The notes converged on the physics (spin-up energy, the slide's momentum account, the Walkout's scale, a spinning ship, a 24-hour day), on the clock offset (now a known custom, Far time, with the twist a double conversion of courtesy), on the false 'every leaver needs a stayer' (now a stayer or a second ship), and on the people who pay (children aboard, Dagny staying, Pim on the Far side) | A second stress-test round (declined: the stage 5 panel sees the fixes in use) |
 | 5 Structure | 2026-12-04 | orchestrator (proxy) | Outline approved after revision: seven scenes, about 12,200 words, with messages stamped in two clocks and two short documents. All must-fix notes resolved (its Stage 5 lens notes) | The notes converged on the twist's fairness (two customs planted, a one-way lateness joke, the instant sent bare, a fair-play table), on a repeated 'someone stays' question (ask and yes merged; Dagny folded into the sums; the call-off offer cut; the ticket learned only after the drop), on scale felt twice, and on why the Keel doesn't read the plan | Keeping nine scenes with the soil scene standalone (declined: it repeated the cost question) |
 | 6 Tone sample | 2026-12-04 | orchestrator (proxy) | Sample accepted (861 words). Cold reader: "wry, patient, fond". Banks lens: Match yes | Carried into the draft: keep the comedy alive through the number-heavy paragraphs; set up the Keel, the Far half and Ilse before they're leaned on; fix the slide's first-hour figure to the bible's (a millimetre in the first hour) | A rewrite of the sample (declined: the tone matched) |
+| 6 Draft 1 | 2026-12-04 | orchestrator (proxy) | Draft 1 accepted for review: 15,048 words measured by the orchestrator (headings included), 0 lint errors, 59 zinger-closer warnings. Gemini's shell call was refused, so the notes section came from a second, no-tools turn | Carried to stage 8: trim under the 15,000 ceiling; fix the family-tree slip in I (who Kofi's great-grandfather is); check the around-the-floor distances; thin the zinger closers | Re-running the draft (declined: it follows the outline and the read-back lands) |
 
 ## Seed stock
 - B, Heft: gravity rising across lifetimes as age-grade, with the settlers' dawnward glasshouses braking the spin.
@@ -45,6 +46,7 @@ Seed issue #41 (https://github.com/bestdan/ai-scifi/issues/41), filed
 | 4 Build | ~300k | five critics |
 | 5 Structure | ~190k | three critics |
 | 6 Tone sample | Gemini 114,946 (input 79,071, output 35,875, thinking 30,277); Claude ~80k | first-reader and Banks |
+| 6 Draft 1 | Gemini 319,181 cumulative in the conversation (draft turn 307,638; notes turn +11,543) | read by the orchestrator |
 
 ## Open questions
 - none
