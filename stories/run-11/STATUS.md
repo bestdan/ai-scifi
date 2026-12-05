@@ -2,8 +2,8 @@
 
 - **Gate mode:** proxy. The human decides stages 0 and 10; the
   orchestrator decides the rest by proxy.
-- **Current stage:** 7 Review.
-- **Next action:** review draft 1 (cold reader, lens critics, comprehension grade).
+- **Current stage:** 8 Revise.
+- **Next action:** Gemini writes draft 2 from `06-revision-plan.md` (replacement paragraphs, spliced by the orchestrator).
 
 ## Drafter
 Stages 6, 8 and 9 use **Gemini 4 Neon (XHigh)** through `~/.local/bin/agy`
@@ -31,6 +31,8 @@ Seed issue #41 (https://github.com/bestdan/ai-scifi/issues/41), filed
 | 5 Structure | 2026-12-04 | orchestrator (proxy) | Outline approved after revision: seven scenes, about 12,200 words, with messages stamped in two clocks and two short documents. All must-fix notes resolved (its Stage 5 lens notes) | The notes converged on the twist's fairness (two customs planted, a one-way lateness joke, the instant sent bare, a fair-play table), on a repeated 'someone stays' question (ask and yes merged; Dagny folded into the sums; the call-off offer cut; the ticket learned only after the drop), on scale felt twice, and on why the Keel doesn't read the plan | Keeping nine scenes with the soil scene standalone (declined: it repeated the cost question) |
 | 6 Tone sample | 2026-12-04 | orchestrator (proxy) | Sample accepted (861 words). Cold reader: "wry, patient, fond". Banks lens: Match yes | Carried into the draft: keep the comedy alive through the number-heavy paragraphs; set up the Keel, the Far half and Ilse before they're leaned on; fix the slide's first-hour figure to the bible's (a millimetre in the first hour) | A rewrite of the sample (declined: the tone matched) |
 | 6 Draft 1 | 2026-12-04 | orchestrator (proxy) | Draft 1 accepted for review: 15,048 words measured by the orchestrator (headings included), 0 lint errors, 59 zinger-closer warnings. Gemini's shell call was refused, so the notes section came from a second, no-tools turn | Carried to stage 8: trim under the 15,000 ceiling; fix the family-tree slip in I (who Kofi's great-grandfather is); check the around-the-floor distances; thin the zinger closers | Re-running the draft (declined: it follows the outline and the read-back lands) |
+| 7 Review draft 1 | 2026-12-04 | orchestrator (proxy) | Comprehension gate **fail**. Grader: Premise, Stakes, Twist, Ending, Reach partial (omits); Why and Who's who got it; Terms missed (stamp, Origin, Closing). Dramatised-partial rule: Premise, Stakes, Twist and Ending each have lost-list entries (2, 7, 4–6 and 8, 9 and 11), so none passes; Reach has none and its Shown-in scene (IV, Bert's blue book) is dramatised, so it would pass, but Terms fails the gate alone. Tone: reader 'warm, wry, wistful' matches the brief. Lenses: every Felt/Craft score 3 except Chiang's Consequence 2. Consensus: the kinship slip (all five), the VII epiphany paragraph and the closing pun (four), the clock rule in III, the dropped Reach and Marta | Revise: `06-revision-plan.md`, 33 items | none (a fail goes to stage 8) |
+| 8 Plan for draft 2 | 2026-12-04 | orchestrator (proxy) | Plan approved: 12 comprehension items, 7 consensus, 14 single-lens; frame kept (Chiang's slips-only form is the runner-up); the ticket stays after the drop (bible amendment 5). Bible arithmetic corrected: an unpaired drop slides the ring about 1.3 mm in the first minute and 8 cm in the first hour, not 1 mm in the first hour; 22 s of error gives 0.3 mm/day. Length target 13,800–14,600 | Gemini, same conversation, replacement paragraphs with section budgets | A whole new draft (declined: run-08 showed it overruns length) |
 
 ## Seed stock
 - B, Heft: gravity rising across lifetimes as age-grade, with the settlers' dawnward glasshouses braking the spin.
@@ -47,6 +49,7 @@ Seed issue #41 (https://github.com/bestdan/ai-scifi/issues/41), filed
 | 5 Structure | ~190k | three critics |
 | 6 Tone sample | Gemini 114,946 (input 79,071, output 35,875, thinking 30,277); Claude ~80k | first-reader and Banks |
 | 6 Draft 1 | Gemini 319,181 cumulative in the conversation (draft turn 307,638; notes turn +11,543) | read by the orchestrator |
+| 7 Review draft 1 | Claude ~760k (first-reader 71k, grader 41k, five lenses 528k, orchestrator ~120k) | |
 
 ## Open questions
 - none
