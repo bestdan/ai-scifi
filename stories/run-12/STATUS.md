@@ -2,8 +2,8 @@
 
 - **Gate mode:** proxy. The human decides stages 0 and 10; the
   orchestrator decides the rest by proxy.
-- **Current stage:** 9 Polish
-- **Next action:** comprehension gate on final.md (fresh first-reader and grader), then EPUB and ready.
+- **Current stage:** 10 Debrief (story ready)
+- **Next action:** the human reads `final.md` (or the EPUB), then the stage 10 debrief, with the Terms check in one or two groups at most (run-11 lesson). The branch lands only on the human's word.
 - **CPU priority:** the human asked (2026-12-29) that this run take lower
   CPU priority than dev work on lindev. The orchestrator's process runs at
   nice 10 with idle I/O class; local commands (lint, scripts, `agy`) run
@@ -37,6 +37,9 @@ Seed issue #42 (https://github.com/bestdan/ai-scifi/issues/42), filed
 | 8 Draft 2 | 2026-12-29 | orchestrator (proxy) | Draft 2 accepted for review: 13,292 words; lint 0 errors, 79 zinger warnings (6.0 per 1,000) | Orchestrator's read: the new keyer rule is on the page (spare keyers at the yard; "Any Hester would do"); the Tally asks and hears "Her refusal is on record"; the birthday answer is planted in scene 1; the toggle hedges are gone; Hester tells the Tally the confession was her price; the barn is rebuilt from voters; the glosses after "No." are cut; the burn follows her boarding. Zinger closers still high, left to stage 9 | Round 2 with the full panel (declined: the stage allows a leaner round; Le Guin keeps Character standing, Asimov and Watts carry the mechanism notes) |
 | 7 Review, draft 2 | 2026-12-29 | orchestrator (proxy) | Comprehension gate **fail** (second in a row). Grader: all six rows partial (omits), Who's who got it, Terms missed (reaction mass, braking flares); 12 lost-list entries, 8 on rows. After the dramatised-partial rule only Reach passes (scene 7 barn, no lost entry). Tone: "warm, wry, serious": match | Lens round leaner (Asimov, Watts, Le Guin): Structure 4 from all three; no structural problem left beyond the Tally's unpaid evasion (a few lines). The reader's answers are closer than draft 1's (the keyer mechanism now clicks, "Any Hester would do"), but the stricter recall standard still fails | — |
 | 9 Polish | Gemini 642,825 (input 446,215, output 196,610, thinking 96,459); Claude spot-checks ~175k | |
+| 9 Final gate | ~120k (first-reader, grader) | |
+| 9 Final gate | 2026-12-29 | orchestrator (proxy) | Comprehension gate on final.md **fail** (grader): all six rows partial (omits), Who's who got it, Terms missed (reaction mass, coverts, filament, louvre); 13 lost-list entries, 9 on rows. Tone "warm, wry, grave": match. Every failing row and the Terms row also failed on draft 2, so per stage 9 step 5 none was broken by polish; logged under "Gate failures" and not restored | Unchanged-or-improved text with a different reader; the loop cap already let these rows through | — |
+| 9 Sign-off | 2026-12-29 | orchestrator (proxy) | **Story ready**: `final.md`, 13,392 words; EPUB `Nothing to Lose.epub` with the cover emblem | Gates 2–9 logged above; the human reads it blind and holds the stage 10 debrief | — |
 | 8 Loop cap | 2026-12-29 | orchestrator (proxy) | **Proceed to stage 9** with the unclosed rows logged under "Gate failures"; the remaining fixes go in as polish required items | Consultant (Codex gpt-6.2-astra, read-only, fresh) chose B (proceed) at 85%: the deciding action is already on the page; what's left is which part of the Tally's exchange carries the decision, plus the early clue and two terms, all within polish. **My leaning was A (one more round), ~75%; I adopted the consultant's call on its crux, which I checked against the round-2 critiques.** The consultant also noted the grader inputs still carried pre-amendment Twist and Ending facts; the bible's ledger now matches the amendment for the final gate | A, a third revision round (my leaning) |
 | 9 Polish | 2026-12-29 | orchestrator (proxy) | final.md accepted for the final gate: 13,392 words, lint 0 errors, 46 zinger warnings (3.4 per 1,000; draft 2 had 79); `dli check` passes. Spot-checks: applied Rajaniemi 1, 2, 5 and Asimov 2, 4, 5 | **Declined:** Rajaniemi 3 ("the spare need never wake" blurs the grown-Hester mechanism the Twist row needs); Rajaniemi 4 (drops the gloss on "braking flares", added to fix a failed term); Asimov 1 ("lied to them for 270 years" loses "forced", which ties the ruling to Hester's correction); Asimov 3 (the replacement explains what "anyway" already shows). Cover emblem: the blue coat button with its snapped thread, teal | — |
 
@@ -61,6 +64,7 @@ Seed issue #42 (https://github.com/bestdan/ai-scifi/issues/42), filed
 
 ## Gate failures
 - Draft 1 and draft 2 failed the comprehension gate; the loop cap passed the story to stage 9. Unclosed on draft 2: Premise, Stakes, Why, Twist, Ending (partial, with lost-list entries); Terms (reaction mass, braking flares). Polish required items 1, 2, 3, 5, 6 target them. Reach passed as a dramatised partial.
+- Final gate on final.md (fresh reader and grader) also failed: Premise, Stakes, Why, Twist, Ending, Reach partial; Terms missed (reaction mass, coverts, filament, louvre). All had failed on draft 2; polish broke none. Worth asking the human at the debrief which rows held for them, since three cold readers in a row recalled the gist but not every link.
 
 ## Open questions
 - None.
