@@ -2,8 +2,8 @@
 
 - **Gate mode:** proxy. The human decides stages 0 and 10; the
   orchestrator decides the rest by proxy.
-- **Current stage:** 8 Revise
-- **Next action:** draft 2 by Gemini through agy, from `06-revision-plan.md`.
+- **Current stage:** 7 Review (round 2)
+- **Next action:** draft 2 review: fresh first-reader, Asimov, Watts, Le Guin, comprehension grader.
 - **CPU priority:** the human asked (2026-12-29) that this run take lower
   CPU priority than dev work on lindev. The orchestrator's process runs at
   nice 10 with idle I/O class; local commands (lint, scripts, `agy`) run
@@ -34,6 +34,7 @@ Seed issue #42 (https://github.com/bestdan/ai-scifi/issues/42), filed
 | 6 Draft 1 | 2026-12-29 | orchestrator (proxy) | Draft 1 accepted for review: 12,863 words with headings; lint 0 errors, 81 zinger-closer warnings (6.3 per 1,000) | Whole outline on the page, the fair-play clues placed, the day arithmetic checks (vote on day 11, vaults on day 6). The orchestrator's read, carried to stage 8: zinger closers high; Pell's scene-1 net line reads as a conditional ('If the workshops build…') though the nets exist; the ending's paragraph after 'No.' states the theme; 'your knee' in scene 2 has no setup; scene 7 crowds six beats (Gemini's own note) | A second drafting pass before review (declined: the review panel should see it first) |
 | 7 Review, draft 1 | 2026-12-29 | orchestrator (proxy) | Comprehension gate **fail**. Grader: Premise, Stakes (errs), Twist, Ending, Reach partial; Why and Who's who got it; Terms missed (convert); 10 lost-list entries. After the dramatised-partial rule: Premise passes (dramatised in scene 5, the keyer fitted, and scene 9, she goes; no lost entry), Reach passes (dramatised in scene 7, the vote and Ottilie; no lost entry); Stakes fails (errs), Twist fails (lost 7, 9), Ending fails (lost 5, 10), Terms fails. Tone: reader "warm, wry, grave" against stage 3's "wry and warm": match | Strict grades applied; no grade raised. Lens scores Structure 3 from all five; consensus on the circuit explained three times, the barn as stock debate, the theme stated after "No.", the twist's mechanism | Passing on the dramatised partials alone (declined: Stakes errs and Terms failed) |
 | 8 Revision plan, round 1 | 2026-12-29 | orchestrator (proxy) | Plan approved: 24 items (`06-revision-plan.md`). Key changes: any keyer reading her living signature keys the circuit, so a copy is a spare key to Orrery's switch (no sensory stream); the Tally asks Orrery whether it holds a copy and hears "Her refusal is on record"; the birthday answer planted in scene 1; hedges on the toggle cut; Hester tells the Tally the confession was her price; "convert" defined; circuit explained once; barn rebuilt as people who pay; theme glosses cut; day thirteen shows her first fear; the burn moves to after she boards. Bible amended to match | Every graded partial, the failed term and each lost-list entry became an item; consensus notes all taken; single-lens notes taken where they close a hole (Asimov's burn timing, Watts's false belief) | Replacement paragraphs only (declined: the barn, the flagship and the kitchen change too much; a whole draft, capped at 15,000) |
+| 8 Draft 2 | 2026-12-29 | orchestrator (proxy) | Draft 2 accepted for review: 13,292 words; lint 0 errors, 79 zinger warnings (6.0 per 1,000) | Orchestrator's read: the new keyer rule is on the page (spare keyers at the yard; "Any Hester would do"); the Tally asks and hears "Her refusal is on record"; the birthday answer is planted in scene 1; the toggle hedges are gone; Hester tells the Tally the confession was her price; the barn is rebuilt from voters; the glosses after "No." are cut; the burn follows her boarding. Zinger closers still high, left to stage 9 | Round 2 with the full panel (declined: the stage allows a leaner round; Le Guin keeps Character standing, Asimov and Watts carry the mechanism notes) |
 
 ## Token use
 | Stage | Tokens | Notes |
@@ -45,6 +46,8 @@ Seed issue #42 (https://github.com/bestdan/ai-scifi/issues/42), filed
 | 5 Structure | ~212k (three critics) | orchestrator ~40k |
 | 6 Tone sample | Gemini 69,597 (input 53,544, output 16,053, thinking 13,411); Claude ~120k | first-reader and Banks |
 | 6 Draft 1 | Gemini 412,344 (input 298,559, output 113,785, thinking 58,175); 917 s | Gemini's shell was blocked; the orchestrator measured and linted |
+| 7 Review, draft 1 | ~735k (first-reader, five critics, grader) | |
+| 8 Draft 2 | Gemini 543,290 (input 385,468, output 157,822, thinking 79,321) | |
 
 ## Seed stock
 - B, the endowing wrong (an unforgiven wrong as the only property; a parent must wrong a child to give it a mind). `03-synthesis.md`.
