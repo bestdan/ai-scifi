@@ -2,8 +2,8 @@
 
 - **Gate mode:** proxy. The human decides stages 0 and 10; the
   orchestrator decides the rest by proxy.
-- **Current stage:** 7 Review (round 2)
-- **Next action:** draft 2 review: fresh first-reader, Asimov, Watts, Le Guin, comprehension grader.
+- **Current stage:** 9 Polish
+- **Next action:** polish draft 2 into final.md (Gemini through agy, 18 required items), then spot-checks and the gate on final.md.
 - **CPU priority:** the human asked (2026-12-29) that this run take lower
   CPU priority than dev work on lindev. The orchestrator's process runs at
   nice 10 with idle I/O class; local commands (lint, scripts, `agy`) run
@@ -35,6 +35,8 @@ Seed issue #42 (https://github.com/bestdan/ai-scifi/issues/42), filed
 | 7 Review, draft 1 | 2026-12-29 | orchestrator (proxy) | Comprehension gate **fail**. Grader: Premise, Stakes (errs), Twist, Ending, Reach partial; Why and Who's who got it; Terms missed (convert); 10 lost-list entries. After the dramatised-partial rule: Premise passes (dramatised in scene 5, the keyer fitted, and scene 9, she goes; no lost entry), Reach passes (dramatised in scene 7, the vote and Ottilie; no lost entry); Stakes fails (errs), Twist fails (lost 7, 9), Ending fails (lost 5, 10), Terms fails. Tone: reader "warm, wry, grave" against stage 3's "wry and warm": match | Strict grades applied; no grade raised. Lens scores Structure 3 from all five; consensus on the circuit explained three times, the barn as stock debate, the theme stated after "No.", the twist's mechanism | Passing on the dramatised partials alone (declined: Stakes errs and Terms failed) |
 | 8 Revision plan, round 1 | 2026-12-29 | orchestrator (proxy) | Plan approved: 24 items (`06-revision-plan.md`). Key changes: any keyer reading her living signature keys the circuit, so a copy is a spare key to Orrery's switch (no sensory stream); the Tally asks Orrery whether it holds a copy and hears "Her refusal is on record"; the birthday answer planted in scene 1; hedges on the toggle cut; Hester tells the Tally the confession was her price; "convert" defined; circuit explained once; barn rebuilt as people who pay; theme glosses cut; day thirteen shows her first fear; the burn moves to after she boards. Bible amended to match | Every graded partial, the failed term and each lost-list entry became an item; consensus notes all taken; single-lens notes taken where they close a hole (Asimov's burn timing, Watts's false belief) | Replacement paragraphs only (declined: the barn, the flagship and the kitchen change too much; a whole draft, capped at 15,000) |
 | 8 Draft 2 | 2026-12-29 | orchestrator (proxy) | Draft 2 accepted for review: 13,292 words; lint 0 errors, 79 zinger warnings (6.0 per 1,000) | Orchestrator's read: the new keyer rule is on the page (spare keyers at the yard; "Any Hester would do"); the Tally asks and hears "Her refusal is on record"; the birthday answer is planted in scene 1; the toggle hedges are gone; Hester tells the Tally the confession was her price; the barn is rebuilt from voters; the glosses after "No." are cut; the burn follows her boarding. Zinger closers still high, left to stage 9 | Round 2 with the full panel (declined: the stage allows a leaner round; Le Guin keeps Character standing, Asimov and Watts carry the mechanism notes) |
+| 7 Review, draft 2 | 2026-12-29 | orchestrator (proxy) | Comprehension gate **fail** (second in a row). Grader: all six rows partial (omits), Who's who got it, Terms missed (reaction mass, braking flares); 12 lost-list entries, 8 on rows. After the dramatised-partial rule only Reach passes (scene 7 barn, no lost entry). Tone: "warm, wry, serious": match | Lens round leaner (Asimov, Watts, Le Guin): Structure 4 from all three; no structural problem left beyond the Tally's unpaid evasion (a few lines). The reader's answers are closer than draft 1's (the keyer mechanism now clicks, "Any Hester would do"), but the stricter recall standard still fails | — |
+| 8 Loop cap | 2026-12-29 | orchestrator (proxy) | **Proceed to stage 9** with the unclosed rows logged under "Gate failures"; the remaining fixes go in as polish required items | Consultant (Codex gpt-6.2-astra, read-only, fresh) chose B (proceed) at 85%: the deciding action is already on the page; what's left is which part of the Tally's exchange carries the decision, plus the early clue and two terms, all within polish. **My leaning was A (one more round), ~75%; I adopted the consultant's call on its crux, which I checked against the round-2 critiques.** The consultant also noted the grader inputs still carried pre-amendment Twist and Ending facts; the bible's ledger now matches the amendment for the final gate | A, a third revision round (my leaning) |
 
 ## Token use
 | Stage | Tokens | Notes |
@@ -48,11 +50,15 @@ Seed issue #42 (https://github.com/bestdan/ai-scifi/issues/42), filed
 | 6 Draft 1 | Gemini 412,344 (input 298,559, output 113,785, thinking 58,175); 917 s | Gemini's shell was blocked; the orchestrator measured and linted |
 | 7 Review, draft 1 | ~735k (first-reader, five critics, grader) | |
 | 8 Draft 2 | Gemini 543,290 (input 385,468, output 157,822, thinking 79,321) | |
+| 7 Review, draft 2 | ~480k (first-reader, three critics, grader) + Codex consult | |
 
 ## Seed stock
 - B, the endowing wrong (an unforgiven wrong as the only property; a parent must wrong a child to give it a mind). `03-synthesis.md`.
 - C, kept disagreement (herd-minds that merge on contact). `03-synthesis.md`.
 - D, Deadware (made things wake; an inert object as the luxury; see Rucker's *Hylozoic*). `03-synthesis.md`.
+
+## Gate failures
+- Draft 1 and draft 2 failed the comprehension gate; the loop cap passed the story to stage 9. Unclosed on draft 2: Premise, Stakes, Why, Twist, Ending (partial, with lost-list entries); Terms (reaction mass, braking flares). Polish required items 1, 2, 3, 5, 6 target them. Reach passed as a dramatised partial.
 
 ## Open questions
 - None.
