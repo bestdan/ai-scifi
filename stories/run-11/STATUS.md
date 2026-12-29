@@ -2,8 +2,8 @@
 
 - **Gate mode:** proxy. The human decides stages 0 and 10; the
   orchestrator decides the rest by proxy.
-- **Current stage:** 10 Debrief (story ready).
-- **Next action:** the human reads `final.md` (or the EPUB) and runs the debrief; the branch lands only on the human's word.
+- **Current stage:** 10 Debrief: done; landing approved
+- **Next action:** none; landed on main.
 
 ## Drafter
 Stages 6, 8 and 9 use **Gemini 4 Neon (XHigh)** through `~/.local/bin/agy`
@@ -79,3 +79,6 @@ Structural notes left open by the cap: section I's ring-numbers wall (Le Guin), 
 
 ## Open questions
 - none
+
+## Landing
+- 2026-12-29: the human approved landing after the stage 10 debrief (`debrief.md`). Felt 4, Craft 5; the check got every row.
