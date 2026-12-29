@@ -312,6 +312,19 @@ refusal was never honoured.
 | the Tally | the fleetfolk's negotiator | an office met by what it does | scene 4, she counts Hester into the record and sets the terms | translated title |
 | keyer | the collar that signs Orrery's keys from Hester's brain | names the device | scene 3, fitted, and what happens if it stops | plain compound |
 
+**Added at stage 7 (draft 1 uses them):**
+
+| Term | Meaning | Job | Clear at first use by | Where the term comes from |
+|---|---|---|---|---|
+| Kestle | Hester's garden-ring habitat | a place name | scene 1, the ring's slope, crag and rim | founders' name |
+| the settled system | the ninety-billion civilisation | names the society | scene 1, "out of ninety billion people across the settled system" | plain words |
+| the ark | Kestle's bird sanctuary | names Hester's work | scene 1, "Kestle's ark held five terraced hectares of Earth birds" | local sense of a plain word |
+| sky-glass | the habitat's clear roof | setting | scene 1, the sparks "beyond the high sky-glass" | plain compound |
+| divers | people who jump from the rim crag and are restored | shows the world's casual death | scene 1, the yellow coats stepping off the ledge | plain word |
+| halting circuit | citizen-built hardware that halts Orrery | the pledge's mechanism | scene 2, Orrery describes it; scene 5, Joss shows it | plain compound |
+| surety | the person whose life backs a promise | names Hester's role | scene 2, "our surety" | plain English |
+| convert | one who gives up copies only once wanted as a pledge | the Tally's objection | scene 4, "A convert can claim anything behind a shut door" | translated |
+
 ## Payoff ledger
 
 | Row | The fact | Hinted at (scene) | Made explicit in (scene) | The explicit line or event | Shown in (scene) |
@@ -338,6 +351,8 @@ refusal was never honoured.
 3. In scene 6 Orrery offers to delete her copy quietly; she refuses and demands the confession. Orrery deletes her copy while she watches.
 4. The convert problem is named and answered by the Tally in scene 8 (Ending row).
 5. Scene numbers in this bible's ledger predate the outline; `05-outline.md` is the authority on where each row lands.
+
+**Amendment from stage 8 (round 1):** the circuit accepts a key from any keyer that reads Hester's living brain signature, and Joss's yard keeps spares. A copy voids the pledge because Orrery could grow a new Hester from it and key the circuit with a spare keyer, so neither her death nor the Tally removing the collar would halt it. No sensory stream is involved (the flagship has no outside network). The purge deletes Orrery's model of her with the records; the yard's template chip is torched. The fleet's braking burn starts once Hester is aboard, on the turn.
 
 ## Rules deliberately broken
 
