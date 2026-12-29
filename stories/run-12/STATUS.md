@@ -2,8 +2,8 @@
 
 - **Gate mode:** proxy. The human decides stages 0 and 10; the
   orchestrator decides the rest by proxy.
-- **Current stage:** 3 Synthesize: writing premises
-- **Next action:** write `03-synthesis.md` (A–D), dispatch the stage 3 panel, consult, decide.
+- **Current stage:** 4 Build: writing the bible
+- **Next action:** write `04-bible.md` with its payoff ledger, meeting the stage 3 conditions; then the stage 4 stress test.
 - **CPU priority:** the human asked (2026-12-29) that this run take lower
   CPU priority than dev work on lindev. The orchestrator's process runs at
   nice 10 with idle I/O class; local commands (lint, scripts, `agy`) run
@@ -29,10 +29,16 @@ Seed issue #42 (https://github.com/bestdan/ai-scifi/issues/42), filed
 |---|---|---|---|---|---|
 | 0 Brief | 2026-12-29 | the human | Approved: novelette 7,500–15,000, proxy, F3, tone left to stage 3, seed from #42 with a seed-adherence line, 3 cards per lens, default panels, Gemini 4 Neon (XHigh) drafts and polishes; run-11 debrief lessons carried as notes (stage 4 world-premise check, stage 10 Terms in one or two groups) | The human chose the seed from the backlog, set the length and the drafter, left the tone to the lenses, and approved the brief | Claude `drafter` role (declined by the human) |
 | 2 Audit | 2026-12-29 | orchestrator (proxy) | Shortlisted four distinct cores: A the keyed pledge (banks/Surety × egan/Installments, 37); B the endowing wrong (chiang/Holdings × tchaikovsky/Nothing Worth Stealing, 36); C kept disagreement (le-guin/Counterbeat × egan/Uncommon Prior, 33); D vinge/Deadware (32) | Top-5 rank 4 (banks/Surety) reuses A's card, so it is skipped; Deadware is the next distinct core and one of the cards where abundance causes the scarcity. A and B are the audit's strongest seed fits (abundance is the cause) | rajaniemi/The Last Drive × watts/Native Speakers (35): both cards leave seed line (a) as backdrop, which the stage 3 proxy rule would reject |
+| 3 Synthesize | 2026-12-29 | orchestrator (proxy) | A, the keyed pledge (banks/Surety × egan/Installments), with seven conditions in `03-synthesis.md`: spare copies destroyed verifiably (keyed lock rejected fast); the change is a named thing, not affection; the world's deal, the aliens' pledge rule, Hester's refusal and the mortal's pay all hold up; Reach on the page; aliens that reason; tone wry and warm, a comedy of courtship with real cost; lead renamed off the names list | Mean rank 1.5 (first for Vinge, Banks; second for Chiang, Cartographer); strong on both seed lines; two non-human minds; estimated minimum 8,250. **Consultant disagreed:** Codex gpt-6.2-astra chose C at 75% (only C's scarce thing can't be made by any act). Overridden: C ranks third with the panel, carries two hard attractors and the weakest other mind, and its own 'go short for a generation' meets the consultant's stated crux for switching to A; A's condition 1 answers the consultant's seed-fit objection | C, kept disagreement (consultant's pick) |
 
 ## Token use
 | Stage | Tokens | Notes |
 |---|---|---|
+
+## Seed stock
+- B, the endowing wrong (an unforgiven wrong as the only property; a parent must wrong a child to give it a mind). `03-synthesis.md`.
+- C, kept disagreement (herd-minds that merge on contact). `03-synthesis.md`.
+- D, Deadware (made things wake; an inert object as the luxury; see Rucker's *Hylozoic*). `03-synthesis.md`.
 
 ## Open questions
 - None.
