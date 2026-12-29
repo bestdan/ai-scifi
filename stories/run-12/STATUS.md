@@ -11,10 +11,8 @@
   `renice -n 10` to it.
 
 ## Drafter
-Stages 6, 8 and 9 use **Gemini 4 Neon (XHigh)** through `~/.local/bin/agy`
-(`--model "Gemini 4 Neon (XHigh)"`), at the human's request, in one resumed
-conversation, per `dev_docs/external-drafter.md`.
-Conversation ID: not yet started.
+Stages 6, 8 and 9 use **Gemini 4 Neon (XHigh)** through `~/.local/bin/agy`, at the human's request, in one resumed conversation, per `dev_docs/external-drafter.md`. agy 1.6.5 no longer recognises the name "Gemini 4 Neon (XHigh)"; it lists the same model as **"Gemini Neon (XHigh)"**, which is what is passed (`--model "Gemini Neon (XHigh)"`).
+Conversation ID: `49affa1b-c897-4cdf-be10-9f8346bb4bc1`. Grants in place (`just lint`, `wc -w`, `write_file(stories/)`); inputs inlined in the prompt.
 
 > **Proxy mode:** this file names the premise once stage 3 decides it. The
 > human doesn't open anything in this story's directory except `final.md`
@@ -32,10 +30,17 @@ Seed issue #42 (https://github.com/bestdan/ai-scifi/issues/42), filed
 | 3 Synthesize | 2026-12-29 | orchestrator (proxy) | A, the keyed pledge (banks/Surety × egan/Installments), with seven conditions in `03-synthesis.md`: spare copies destroyed verifiably (keyed lock rejected fast); the change is a named thing, not affection; the world's deal, the aliens' pledge rule, Hester's refusal and the mortal's pay all hold up; Reach on the page; aliens that reason; tone wry and warm, a comedy of courtship with real cost; lead renamed off the names list | Mean rank 1.5 (first for Vinge, Banks; second for Chiang, Cartographer); strong on both seed lines; two non-human minds; estimated minimum 8,250. **Consultant disagreed:** Codex gpt-6.2-astra chose C at 75% (only C's scarce thing can't be made by any act). Overridden: C ranks third with the panel, carries two hard attractors and the weakest other mind, and its own 'go short for a generation' meets the consultant's stated crux for switching to A; A's condition 1 answers the consultant's seed-fit objection | C, kept disagreement (consultant's pick) |
 | 4 Build | 2026-12-29 | orchestrator (proxy) | Bible approved after the stress test; every must-fix note resolved (stress-test log in the bible) | The notes converged on consent (all five lenses: a second vote, afraid and narrow, before anything is destroyed), the twist's mechanism (the sleep net never switched off; the keyer matches a signature), verification (citizen-built circuit, Deep Stores destroyed by hand, the Tally reads the held vote and what people stop doing), converts and volunteers refused, the 611 dead refusers, the switch in the fleetfolk's hands, and the flight arithmetic (thirty years' braking; the turn as the last day to stop or climb back; six-year term). The world's premises check from run-11's debrief is met: who the work is for (the fleetfolk; the system wants it because of Calder), where the means come from (plenty; the yards' volunteers), why people go along (the vote, held under fear) | A second stress-test round (declined: the stage 5 panel sees the fixes in use) |
 | 5 Structure | 2026-12-29 | orchestrator (proxy) | Outline approved after revision: nine scenes, about 13,200 words, day-count headings and a bedtime device. All must-fix notes resolved (its Stage 5 lens notes) | The notes converged on scene 5's missing choice (now Orrery's quiet-deletion offer, refused), the eleven-second clue's mechanism (Orrery's template), the convert problem after the twist (named and answered by the Tally), a repeated why-this-pledge argument (scene 2 trimmed; the Tally alone tests alternatives), and a crammed vote scene (split, with scale felt) | Keeping seven scenes with the vote and the Tally in one (declined: it couldn't hold the scale or the convert answer) |
+| 6 Tone sample | 2026-12-29 | orchestrator (proxy) | Sample accepted (1,850 words, scene 1). Cold reader: "warm, wry, quiet". Banks lens: Match yes | Carried into the draft: courtship comedy from what Orrery does, back fast in scene 2; fix Pell's clock; put 'switched off' in Hester's knowledge, not the narrator's (twist fairness); hold scene budgets (the sample ran 550 over) | A rewrite of the sample (declined: the tone matched) |
 
 ## Token use
 | Stage | Tokens | Notes |
 |---|---|---|
+| 1 Ideate | ~780k (ten lens-ideators, 69k–88k each) | |
+| 2 Audit | ~160k (cartographer) | |
+| 3 Synthesize | ~330k (four critics) + Codex consult | orchestrator ~60k |
+| 4 Build | ~355k (five critics) | orchestrator ~80k |
+| 5 Structure | ~212k (three critics) | orchestrator ~40k |
+| 6 Tone sample | Gemini 69,597 (input 53,544, output 16,053, thinking 13,411); Claude ~120k | first-reader and Banks |
 
 ## Seed stock
 - B, the endowing wrong (an unforgiven wrong as the only property; a parent must wrong a child to give it a mind). `03-synthesis.md`.
