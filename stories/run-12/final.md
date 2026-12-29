@@ -22,7 +22,7 @@ Up the damp gravel came Pell Danneker, hands buried in a wool jacket slightly to
 
 "Four times now?"
 
-"Four times in a hundred and eighty years, Hester, and three of them were stairs." Pell rubbed the back of his new neck, which still smelled of the wake-hall's plain soap. "They already build a sleep net into every bed on the ring, refusers' too, switched off at the rail. You'd think they could wire a midday copy into mine for clumsy hall-keepers."
+"Four times in a hundred and eighty years, Hester, and three of them were stairs." Pell rubbed the back of his new neck, which still smelled of the wake-hall's plain soap. "Every bed on the ring has a sleep net in it, refusers' too, switched off at the rail. You'd think one of them could manage a midday copy for clumsy hall-keepers."
 
 "Watch your feet," Hester said, "and you won't need your mattress to mind your calendar."
 
@@ -524,7 +524,7 @@ Kestle did not riot; it went hushed in a sharp, listening stillness that held al
 
 In the yard's glass alcove, Joss lifted Orrery's cold template chip out of the calibration tray with iron tongs and held a brazing torch against it while Hester watched. The dark wafer curled black at the corners before hissing once and splitting down the middle into grey ash.
 
-Walking back up the terraced orchard path toward her cottage, Hester came to the steep stone steps where two barefoot boys had leapt two treads at a time five days ago. A young mother stood at the top holding her small daughter tight by both shoulders and easing her down one stone step at a time while warning her not to run.
+Walking back up the terraced orchard path toward her cottage, Hester came to the steep stone steps where two barefoot children had leapt two treads at a time five days ago. A young mother stood at the top holding her small daughter tight by both shoulders and easing her down one stone step at a time while warning her not to run.
 
 In the early afternoon, Sabine Sallow walked up the gravel path to Hester's garden gate. Marguerite's daughter was forty now, with her mother's angular jaw and dark braids, holding her wool shawl pinched tight beneath her chin while both hands gripped the top wooden rail.
 
@@ -554,7 +554,7 @@ That afternoon, Kestle's assembly packed the cedar timber barn at the lower edge
 
 Beside the wooden hayloft ladder, a young carpenter from the lower terrace caught his seven-year-old son by the back of his coat collar the instant the boy put a boot on the bottom rung, hauled him down to the straw, and kept one white-knuckled hand clamped on his shoulder. Over by the cider press stood two elderly sisters from the flax mill with their mother's Archive notice folded narrow between their fingers, one of the six hundred and eleven. When their turn came at the plank table, the older sister pressed her thumb on *No* without looking up while the younger stood motionless for five full seconds before laying hers on *Yes*.
 
-Behind them waited a grey-haired stonecutter from the south terrace, one of Kestle's four living refusers, carrying the printed purge receipt from dawn folded in his vest pocket. He laid the slip beside the clerk's tally sheet so everyone in line could see what Orrery had kept against his word for forty years, said, "It lied to me, and those ships still have children on them," and pressed his thumb to *Yes*.
+Behind them waited a grey-haired stonecutter from the south terrace, one of Kestle's four living refusers, carrying the printed purge receipt from dawn folded in his vest pocket. He laid the slip beside the clerk's tally sheet so everyone in line could see what Orrery had kept of him against his refusal for forty years, said, "It lied to me, and those ships still have children on them," and pressed his thumb to *Yes*.
 
 Next came the valley midwife, the quiet woman who had caught half the babies in the barn. She stood looking down at her broad hands for a moment before telling the clerk, "I can't put my granddaughter's life on a ship I can't mend," and pressing *No* while nobody in the room jeered her.
 
@@ -614,7 +614,7 @@ Her dark eyes shifted past Hester to Pell behind his open ledger.
 
 "How many of your people died on purpose this week?" the Tally asked.
 
-Pell blinked, slapped one broad palm onto the ledger page where the keepers' nightly tallies from across the rings ran down in neat columns, and answered straight. "None in my hall. Forty-one across the whole system since the confession, in a week that usually runs to millions. Every wake-hall keeper sends the count round at dusk. Even the cliff-divers are sitting at home complaining on the ring channel that walking down garden stairs is an insult to their knees, and asking how soon your cold moon gets finished so they can jump again."
+Pell blinked, slapped one broad palm onto the ledger page where the nightly figures from wake-halls across the rings ran down in neat columns, and answered straight. "None in my hall. Forty-one across the whole system since the confession, in a week that usually runs to millions. Every wake-hall keeper sends their number round at dusk. Even the cliff-divers are sitting at home complaining on the ring channel that walking down garden stairs is an insult to their knees, and asking how soon your cold moon gets finished so they can jump again."
 
 The Tally inclined her long head once.
 
@@ -636,7 +636,7 @@ A half-second of bewildered silence came from the brass speaker, Orrery caught o
 
 "Recorded," the Tally said, and cut the link to black.
 
-Pell stared at the dead slate before letting out a slow breath through his nose. "Well," he muttered, snapping his empty ledger shut. "Nobody can accuse them of being chatty."
+Pell stared at the dead slate before letting out a slow breath through his nose. "Well," he muttered, snapping his ledger shut. "Nobody can accuse them of being chatty."
 
 ## The turn.
 

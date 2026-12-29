@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" data-palette="teal">
+  <circle cx="500" cy="500" r="360"/>
+  <circle cx="500" cy="500" r="290"/>
+  <circle cx="420" cy="420" r="38"/>
+  <circle cx="580" cy="420" r="38"/>
+  <circle cx="420" cy="580" r="38"/>
+  <circle cx="580" cy="580" r="38"/>
+  <path d="M420 420 L580 580"/>
+  <path d="M580 420 L548 452"/>
+  <path d="M420 580 C 360 680, 300 760, 230 800"/>
+  <path d="M230 800 C 210 812, 196 830, 192 856"/>
+</svg>
