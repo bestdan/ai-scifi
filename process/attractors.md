@@ -29,7 +29,8 @@ drifted from what the human asked for.
   and calibration-02. Hard.
 - **The small pastoral polity: a valley, a village, an orchard, a harbour
   town.** calibration-01, calibration-02, run-02, run-03, run-09 (a sealed
-  Ganymede town, named). Hard.
+  Ganymede town, named), run-12 (a market town on a zone line, 1 card).
+  Hard.
 - **A nation of 400,000 people.** run-06, three cards.
 
 ## Story shapes
@@ -38,8 +39,9 @@ drifted from what the human asked for.
   a clerk's office, a tribunal, a reader panel, a comprehension gate, a
   wording office. calibration-01 (the certifier's dilemma, 7 cards),
   calibration-02 (6), run-02 (8), run-03 (5), run-06 (10), run-08 (3),
-  run-09 (3), run-11 (1, a genome audit named as the obstacle). The
-  strongest attractor there is. Hard.
+  run-09 (3), run-11 (1, a genome audit named as the obstacle), run-12 (1,
+  human judges who pick which machine minds live on). The strongest
+  attractor there is. Hard.
 - **Law, votes, quorums and consent as the frame.** calibration-01 (8),
   calibration-02 (10), run-06 (consent after the fact, 4), run-08 (charters
   and fostering law, 4). Hard.
@@ -102,7 +104,8 @@ drifted from what the human asked for.
 - **Why the human: the neutral outsider or the middle tempo.** A human is
   hired because nobody owns their language and they hold no stake, or
   because they think at a speed between a fast species and a slow one.
-  run-10, 8 cards on these two answers.
+  run-10, 8 cards on these two answers; run-12, 1 card (an exile's taste
+  valued because no machine mind shaped it). Hard.
 - **Two building fronts that won't match where they meet:** a structure
   begun at one point and grown or built both ways, whose halves disagree
   in strain, form, datum or length at the closing joint. run-11, 5 cards
@@ -140,6 +143,32 @@ drifted from what the human asked for.
   rises steadily through the job (gravity, here) becomes a person's
   age-grade, kin group or cause of death. run-11, 2 cards that derived the
   same curve blind, and a third lens's shared physics.
+- **The prize is whatever its owners didn't make:** a stranger, a
+  surprise, an opponent, a second opinion, taste nobody shaped, rock
+  nobody has read, a mind not already one of them. The abstract form of
+  the obvious "originality, attention, authenticity" card. run-12, about
+  10 cards across 8 lenses.
+- **Geometry as the ceiling:** a boundary, a surface or a view caps the
+  society (a solid angle of sky, a border's length, a frontier's surface,
+  a cosmic horizon, the volume within light-lag of a hub, a line of
+  sight). run-12, 7 cards across 6 lenses. Partly charted in nonfiction
+  (Hanson).
+- **Waste heat against cold sky as the ceiling on thought:** radiators,
+  cold patches and sky shares decide how much a civilization can think or
+  live. run-12, 2 near-duplicate cards from blind lenses; charted in print
+  (*Accelerando*) and in the aestivation hypothesis.
+- **A swarm of uploaded minds pauses a slice of itself for decades** to
+  re-aim or clear itself toward something in the sky, with the
+  protagonist's household or spouse in the paused slice. run-12, 2 cards,
+  same decision, blind.
+- **Herds of seed machines driven to a closing frontier,** told as a
+  Western on starships (trail boss, drovers, the last season). run-12, 2
+  cards.
+- **Loss made real:** the valued thing is whatever can truly be lost: a
+  pledge with nothing backed up, an unforgiven wrong, a foreseen dying,
+  something worth stealing, a store that can only be divided. run-12, 5
+  cards across 4 lenses, and the run's strongest Yield. Productive ground,
+  but the model reaches for it.
 
 ## Protagonists
 
@@ -170,7 +199,8 @@ drifted from what the human asked for.
 - **The keeper's one irreversible switch:** a lone custodian holds a valve,
   a burn, a convention or the last row, and the mind's self is on the far
   side. run-09, 9 cards; run-10, 1 card (the one promise that can't be
-  taken back). Hard.
+  taken back); run-12, 2 cards (a parent committing an infant's
+  perception; a rigger whose turn pauses his spouse). Hard.
 
 ## Ground a finished story took
 
@@ -193,6 +223,9 @@ Noor · Nell · Mira · Wren · Ama. Ines alone led cards in run-02, run-03,
 run-04 and run-06. `process/prose-rules.toml` warns on these in a draft.
 
 Kofi and Dariusz each led two cards from blind lenses in run-10.
+
+Akan names for leads: run-10's Kofi, then Osei and Sefa in run-12 (two of
+six named leads, with two more West African surnames).
 
 ## Wording
 
